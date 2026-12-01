@@ -1,175 +1,175 @@
 {
   "ok": true,
-  "generated_at": "2026-11-28T02:48:50.221813+00:00",
+  "generated_at": "2026-12-01T00:28:04.001888+00:00",
   "source": "Google News RSS (gratis)",
-  "news_pulse": -36.1,
+  "news_pulse": -43.2,
   "label": "bajista",
   "drivers": [
     {
-      "category": "Desescalada / acuerdo",
-      "score": 21.15,
-      "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "n": 11
-    },
-    {
-      "category": "Aranceles / guerra comercial",
-      "score": -20.5,
-      "direction": "bajista",
-      "why": "Aranceles/limites a chips danan a las tecnologicas del US100",
-      "n": 14
-    },
-    {
-      "category": "Geopolitica/escalada",
-      "score": -17.32,
-      "direction": "bajista",
-      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "n": 9
-    },
-    {
       "category": "Fed hawkish",
-      "score": -14.52,
+      "score": -37.5,
       "direction": "bajista",
       "why": "Sesgo hawkish presiona valoraciones tech del US100",
-      "n": 10
+      "n": 23
+    },
+    {
+      "category": "Mercado risk-on",
+      "score": 16.22,
+      "direction": "alcista",
+      "why": "Tono de mercado positivo (risk-on)",
+      "n": 13
     },
     {
       "category": "Ormuz cerrado/amenazado",
-      "score": -11.22,
+      "score": -11.54,
       "direction": "bajista",
       "why": "Disrupcion en Ormuz dispara el petroleo -> inflacion y risk-off",
       "n": 5
     },
     {
-      "category": "Mercado risk-on",
-      "score": 8.6,
+      "category": "Geopolitica/escalada",
+      "score": -9.11,
+      "direction": "bajista",
+      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "n": 4
+    },
+    {
+      "category": "Desescalada / acuerdo",
+      "score": 7.78,
       "direction": "alcista",
-      "why": "Tono de mercado positivo (risk-on)",
-      "n": 7
+      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
+      "n": 3
+    },
+    {
+      "category": "Aranceles / guerra comercial",
+      "score": -6.52,
+      "direction": "bajista",
+      "why": "Aranceles/limites a chips danan a las tecnologicas del US100",
+      "n": 4
     }
   ],
   "headlines": [
     {
-      "title": "Oil prices rise after tankers hit mines in Strait of Hormuz - Middle East Monitor",
-      "source": "Middle East Monitor",
-      "when": "2026-11-27T08:15:00+00:00",
-      "hours_ago": 18.6,
+      "title": "WTI OIl is looking for direction around $83.00 despite ongoing attacks in Hormuz - FXStreet",
+      "source": "FXStreet",
+      "when": "2026-11-30T12:40:03+00:00",
+      "hours_ago": 11.8,
       "category": "Ormuz cerrado/amenazado",
       "direction": "bajista",
       "why": "Disrupcion en Ormuz dispara el petroleo -> inflacion y risk-off",
-      "score": -3.8
+      "score": -2.81
     },
     {
-      "title": "Iran Claims Oil Tanker Explodes After Hitting Mine in Hormuz - https://houseofsaud.com/",
-      "source": "https://houseofsaud.com/",
-      "when": "2026-11-27T13:56:19+00:00",
-      "hours_ago": 12.9,
+      "title": "SpaceX Denies Iran Used Starlink to Attack U.S. Troops - Gizmodo",
+      "source": "Gizmodo",
+      "when": "2026-11-30T20:20:16+00:00",
+      "hours_ago": 4.1,
+      "category": "Geopolitica/escalada",
+      "direction": "bajista",
+      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "score": -2.79
+    },
+    {
+      "title": "Is Iran carrying out double-tap attacks on ships passing through Hormuz? - Al Jazeera",
+      "source": "Al Jazeera",
+      "when": "2026-11-30T10:57:34+00:00",
+      "hours_ago": 13.5,
       "category": "Ormuz cerrado/amenazado",
       "direction": "bajista",
       "why": "Disrupcion en Ormuz dispara el petroleo -> inflacion y risk-off",
-      "score": -2.75
+      "score": -2.71
     },
     {
-      "title": "U.S. military says it disabled another ship that tried to breach naval blockade on Iranian ports - PBS",
-      "source": "PBS",
-      "when": "2026-11-27T19:39:21+00:00",
-      "hours_ago": 7.2,
-      "category": "Geopolitica/escalada",
-      "direction": "bajista",
-      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.64
+      "title": "Iran war diplomacy turns toward reopening Strait of Hormuz - DD News",
+      "source": "DD News",
+      "when": "2026-11-30T18:07:20+00:00",
+      "hours_ago": 6.3,
+      "category": "Desescalada / acuerdo",
+      "direction": "alcista",
+      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
+      "score": 2.68
     },
     {
-      "title": "Trump Says He Can End Iran War 'Whenever I Want,' Confirms Plan to Hit Suspected Nuclear Site - news.sbs.co.kr",
-      "source": "news.sbs.co.kr",
-      "when": "2026-11-27T18:28:01+00:00",
-      "hours_ago": 8.3,
-      "category": "Geopolitica/escalada",
-      "direction": "bajista",
-      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.58
-    },
-    {
-      "title": "Resolution 1701 vs framework deal: What changes for Lebanon? - The New Arab",
+      "title": "Lebanon arrests former Assad aide over 2013 chemical attack - The New Arab",
       "source": "The New Arab",
-      "when": "2026-11-27T17:50:13+00:00",
-      "hours_ago": 9.0,
-      "category": "Desescalada / acuerdo",
-      "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.55
-    },
-    {
-      "title": "Israeli strikes kill Hamas deputy education minister and his wife as Gaza ceasefire comes under renewed strain - Latin Times",
-      "source": "Latin Times",
-      "when": "2026-11-27T15:41:22+00:00",
-      "hours_ago": 11.1,
-      "category": "Desescalada / acuerdo",
-      "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.44
-    },
-    {
-      "title": "Nvidia’s Restricted AI Chips Command Millions in China Despite US Export Ban - Vision Times",
-      "source": "Vision Times",
-      "when": "2026-11-28T01:01:39+00:00",
-      "hours_ago": 1.8,
-      "category": "Aranceles / guerra comercial",
-      "direction": "bajista",
-      "why": "Aranceles/limites a chips danan a las tecnologicas del US100",
-      "score": -2.43
-    },
-    {
-      "title": "Russia strikes power plant in Ukraine after Trump announces energy ceasefire - ABC News - Breaking News, Latest News and Videos",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "when": "2026-11-27T15:21:12+00:00",
-      "hours_ago": 11.5,
-      "category": "Desescalada / acuerdo",
-      "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.43
-    },
-    {
-      "title": "US Plans to Expand ASML Export Ban to China Netherlands Moves to Block - Technetbook",
-      "source": "Technetbook",
-      "when": "2026-11-27T22:11:00+00:00",
-      "hours_ago": 4.6,
-      "category": "Aranceles / guerra comercial",
-      "direction": "bajista",
-      "why": "Aranceles/limites a chips danan a las tecnologicas del US100",
-      "score": -2.31
-    },
-    {
-      "title": "Global shares mostly rise ahead of Wall Street's reopening after Thanksgiving - BNN Bloomberg",
-      "source": "BNN Bloomberg",
-      "when": "2026-11-27T11:27:14+00:00",
-      "hours_ago": 15.4,
-      "category": "Desescalada / acuerdo",
-      "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.23
-    },
-    {
-      "title": "Democrats aim to hold Trump accountable amid Iran ceasefire deal - ABC News - Breaking News, Latest News and Videos",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "when": "2026-11-27T11:11:16+00:00",
-      "hours_ago": 15.6,
-      "category": "Desescalada / acuerdo",
-      "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.22
-    },
-    {
-      "title": "Iran accused of deadly drone attack in Kuwait that sparks EU call to step up pressure on Tehran - CBS News",
-      "source": "CBS News",
-      "when": "2026-11-27T10:07:00+00:00",
-      "hours_ago": 16.7,
+      "when": "2026-11-30T16:25:07+00:00",
+      "hours_ago": 8.0,
       "category": "Geopolitica/escalada",
       "direction": "bajista",
       "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.17
+      "score": -2.6
+    },
+    {
+      "title": "Collapse of Gaza ceasefire would leave no peace plan to return to, Board of Peace chief warns - Arab News",
+      "source": "Arab News",
+      "when": "2026-11-30T15:56:17+00:00",
+      "hours_ago": 8.5,
+      "category": "Desescalada / acuerdo",
+      "direction": "alcista",
+      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
+      "score": 2.57
+    },
+    {
+      "title": "Ukraine Signals Readiness for Ceasefire as Pressure Mounts on Putin - Crude Oil Prices Today | OilPrice.com",
+      "source": "Crude Oil Prices Today | OilPrice.com",
+      "when": "2026-11-30T15:00:00+00:00",
+      "hours_ago": 9.5,
+      "category": "Desescalada / acuerdo",
+      "direction": "alcista",
+      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
+      "score": 2.53
+    },
+    {
+      "title": "Netanyahu tried to sell an Iran attack as early as this week to rival Eisenkot, sources say - CNN",
+      "source": "CNN",
+      "when": "2026-11-30T13:29:44+00:00",
+      "hours_ago": 11.0,
+      "category": "Geopolitica/escalada",
+      "direction": "bajista",
+      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "score": -2.45
+    },
+    {
+      "title": "DXY Forecast: US CPI, Fed Rate Hike and Dollar Outlook - www.equiti.com",
+      "source": "www.equiti.com",
+      "when": "2026-11-30T22:08:36+00:00",
+      "hours_ago": 2.3,
+      "category": "Fed hawkish",
+      "direction": "bajista",
+      "why": "Sesgo hawkish presiona valoraciones tech del US100",
+      "score": -2.4
+    },
+    {
+      "title": "Wall Street's Black Friday rally was its third-best since 1950. The two bigger ones came in 1971 and right before the Great Recession in 2007 - Fortune",
+      "source": "Fortune",
+      "when": "2026-11-30T21:56:00+00:00",
+      "hours_ago": 2.5,
+      "category": "Recesion / debilidad",
+      "direction": "bajista",
+      "why": "Temor de recesion pesa sobre las acciones",
+      "score": -2.39
+    },
+    {
+      "title": "Fed Rate Hike Dec. 9: 95.9% Odds of Quarter-Point Increase - News and Statistics - IndexBox",
+      "source": "IndexBox",
+      "when": "2026-11-30T21:42:14+00:00",
+      "hours_ago": 2.8,
+      "category": "Fed hawkish",
+      "direction": "bajista",
+      "why": "Sesgo hawkish presiona valoraciones tech del US100",
+      "score": -2.38
+    },
+    {
+      "title": "hormuz tanker houthi attacks crude fed rbi rates ajay bagga - Zee Business",
+      "source": "Zee Business",
+      "when": "2026-11-30T04:03:01+00:00",
+      "hours_ago": 20.4,
+      "category": "Ormuz cerrado/amenazado",
+      "direction": "bajista",
+      "why": "Disrupcion en Ormuz dispara el petroleo -> inflacion y risk-off",
+      "score": -2.31
     }
   ],
-  "conclusion": "El contexto de noticias inclina al US100 en sentido bajista (pulso -36/100). Presion bajista por: Aranceles / guerra comercial (Aranceles/limites a chips danan a las tecnologicas del US100); Geopolitica/escalada (Escalada geopolitica = risk-off, salida de activos de riesgo); Fed hawkish (Sesgo hawkish presiona valoraciones tech del US100). Apoyo alcista por: Desescalada / acuerdo (Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo); Mercado risk-on (Tono de mercado positivo (risk-on)); Petroleo a la baja (Petroleo a la baja alivia presion inflacionaria -> apoyo al US100). Recuerda: los titulares geopoliticos pueden revertir el sesgo tecnico en minutos; ajusta riesgo ante eventos vivos.",
-  "raw_count": 429
+  "conclusion": "El contexto de noticias inclina al US100 en sentido bajista (pulso -43/100). Presion bajista por: Fed hawkish (Sesgo hawkish presiona valoraciones tech del US100); Ormuz cerrado/amenazado (Disrupcion en Ormuz dispara el petroleo -> inflacion y risk-off); Geopolitica/escalada (Escalada geopolitica = risk-off, salida de activos de riesgo). Apoyo alcista por: Mercado risk-on (Tono de mercado positivo (risk-on)); Desescalada / acuerdo (Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo); Petroleo a la baja (Petroleo a la baja alivia presion inflacionaria -> apoyo al US100). Recuerda: los titulares geopoliticos pueden revertir el sesgo tecnico en minutos; ajusta riesgo ante eventos vivos.",
+  "raw_count": 504
 }
