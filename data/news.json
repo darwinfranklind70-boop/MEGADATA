@@ -1,175 +1,175 @@
 {
   "ok": true,
-  "generated_at": "2026-12-01T00:28:04.001888+00:00",
+  "generated_at": "2026-12-02T09:33:56.044431+00:00",
   "source": "Google News RSS (gratis)",
-  "news_pulse": -43.2,
+  "news_pulse": -59.4,
   "label": "bajista",
   "drivers": [
     {
-      "category": "Fed hawkish",
-      "score": -37.5,
-      "direction": "bajista",
-      "why": "Sesgo hawkish presiona valoraciones tech del US100",
-      "n": 23
-    },
-    {
-      "category": "Mercado risk-on",
-      "score": 16.22,
-      "direction": "alcista",
-      "why": "Tono de mercado positivo (risk-on)",
-      "n": 13
-    },
-    {
       "category": "Ormuz cerrado/amenazado",
-      "score": -11.54,
+      "score": -32.28,
       "direction": "bajista",
       "why": "Disrupcion en Ormuz dispara el petroleo -> inflacion y risk-off",
-      "n": 5
+      "n": 10
+    },
+    {
+      "category": "Fed hawkish",
+      "score": -18.02,
+      "direction": "bajista",
+      "why": "Sesgo hawkish presiona valoraciones tech del US100",
+      "n": 11
+    },
+    {
+      "category": "Petroleo al alza",
+      "score": -15.35,
+      "direction": "bajista",
+      "why": "Petroleo al alza alimenta inflacion y frena al Nasdaq",
+      "n": 10
     },
     {
       "category": "Geopolitica/escalada",
-      "score": -9.11,
+      "score": -13.82,
       "direction": "bajista",
       "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "n": 4
+      "n": 5
     },
     {
       "category": "Desescalada / acuerdo",
-      "score": 7.78,
+      "score": 10.69,
       "direction": "alcista",
       "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "n": 3
+      "n": 6
     },
     {
-      "category": "Aranceles / guerra comercial",
-      "score": -6.52,
-      "direction": "bajista",
-      "why": "Aranceles/limites a chips danan a las tecnologicas del US100",
-      "n": 4
+      "category": "Mercado risk-on",
+      "score": 10.56,
+      "direction": "alcista",
+      "why": "Tono de mercado positivo (risk-on)",
+      "n": 9
     }
   ],
   "headlines": [
     {
-      "title": "WTI OIl is looking for direction around $83.00 despite ongoing attacks in Hormuz - FXStreet",
-      "source": "FXStreet",
-      "when": "2026-11-30T12:40:03+00:00",
-      "hours_ago": 11.8,
+      "title": "Why Is Oil Up Today? WTI Crude Jumps 4.9% to $86.47 as Iran Attacks on Hormuz Tankers Intensify - Around Prague",
+      "source": "Around Prague",
+      "when": "2026-12-01T15:32:40+00:00",
+      "hours_ago": 18.0,
       "category": "Ormuz cerrado/amenazado",
       "direction": "bajista",
       "why": "Disrupcion en Ormuz dispara el petroleo -> inflacion y risk-off",
-      "score": -2.81
+      "score": -3.85
     },
     {
-      "title": "SpaceX Denies Iran Used Starlink to Attack U.S. Troops - Gizmodo",
-      "source": "Gizmodo",
-      "when": "2026-11-30T20:20:16+00:00",
-      "hours_ago": 4.1,
-      "category": "Geopolitica/escalada",
-      "direction": "bajista",
-      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.79
-    },
-    {
-      "title": "Is Iran carrying out double-tap attacks on ships passing through Hormuz? - Al Jazeera",
-      "source": "Al Jazeera",
-      "when": "2026-11-30T10:57:34+00:00",
-      "hours_ago": 13.5,
+      "title": "WATCH: Smoke was seen rising from a vessel around the Strait of Hormuz early morning on Wednesday, Dec. 2. Tehran has imposed restrictions on vessels wanting to pass through the Strait of Hormuz and has attacked ships it says violated those restrictions, - Facebook",
+      "source": "Facebook",
+      "when": "2026-12-02T08:11:57+00:00",
+      "hours_ago": 1.4,
       "category": "Ormuz cerrado/amenazado",
       "direction": "bajista",
       "why": "Disrupcion en Ormuz dispara el petroleo -> inflacion y risk-off",
-      "score": -2.71
+      "score": -3.42
     },
     {
-      "title": "Iran war diplomacy turns toward reopening Strait of Hormuz - DD News",
-      "source": "DD News",
-      "when": "2026-11-30T18:07:20+00:00",
-      "hours_ago": 6.3,
-      "category": "Desescalada / acuerdo",
-      "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.68
-    },
-    {
-      "title": "Lebanon arrests former Assad aide over 2013 chemical attack - The New Arab",
-      "source": "The New Arab",
-      "when": "2026-11-30T16:25:07+00:00",
-      "hours_ago": 8.0,
-      "category": "Geopolitica/escalada",
+      "title": "Brent Tops $95 as Hormuz Attacks, Iran Standoff Rattle Oil Markets; OPEC+ Pushes 2027 Quota Call to June - BigGo Finance",
+      "source": "BigGo Finance",
+      "when": "2026-12-02T08:06:00+00:00",
+      "hours_ago": 1.5,
+      "category": "Ormuz cerrado/amenazado",
       "direction": "bajista",
-      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.6
+      "why": "Disrupcion en Ormuz dispara el petroleo -> inflacion y risk-off",
+      "score": -3.41
     },
     {
-      "title": "Collapse of Gaza ceasefire would leave no peace plan to return to, Board of Peace chief warns - Arab News",
+      "title": "Oil prices extend gains on shipping attacks in Strait of Hormuz - Arab News",
       "source": "Arab News",
-      "when": "2026-11-30T15:56:17+00:00",
-      "hours_ago": 8.5,
-      "category": "Desescalada / acuerdo",
-      "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.57
-    },
-    {
-      "title": "Ukraine Signals Readiness for Ceasefire as Pressure Mounts on Putin - Crude Oil Prices Today | OilPrice.com",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "when": "2026-11-30T15:00:00+00:00",
-      "hours_ago": 9.5,
-      "category": "Desescalada / acuerdo",
-      "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.53
-    },
-    {
-      "title": "Netanyahu tried to sell an Iran attack as early as this week to rival Eisenkot, sources say - CNN",
-      "source": "CNN",
-      "when": "2026-11-30T13:29:44+00:00",
-      "hours_ago": 11.0,
-      "category": "Geopolitica/escalada",
-      "direction": "bajista",
-      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.45
-    },
-    {
-      "title": "DXY Forecast: US CPI, Fed Rate Hike and Dollar Outlook - www.equiti.com",
-      "source": "www.equiti.com",
-      "when": "2026-11-30T22:08:36+00:00",
-      "hours_ago": 2.3,
-      "category": "Fed hawkish",
-      "direction": "bajista",
-      "why": "Sesgo hawkish presiona valoraciones tech del US100",
-      "score": -2.4
-    },
-    {
-      "title": "Wall Street's Black Friday rally was its third-best since 1950. The two bigger ones came in 1971 and right before the Great Recession in 2007 - Fortune",
-      "source": "Fortune",
-      "when": "2026-11-30T21:56:00+00:00",
-      "hours_ago": 2.5,
-      "category": "Recesion / debilidad",
-      "direction": "bajista",
-      "why": "Temor de recesion pesa sobre las acciones",
-      "score": -2.39
-    },
-    {
-      "title": "Fed Rate Hike Dec. 9: 95.9% Odds of Quarter-Point Increase - News and Statistics - IndexBox",
-      "source": "IndexBox",
-      "when": "2026-11-30T21:42:14+00:00",
-      "hours_ago": 2.8,
-      "category": "Fed hawkish",
-      "direction": "bajista",
-      "why": "Sesgo hawkish presiona valoraciones tech del US100",
-      "score": -2.38
-    },
-    {
-      "title": "hormuz tanker houthi attacks crude fed rbi rates ajay bagga - Zee Business",
-      "source": "Zee Business",
-      "when": "2026-11-30T04:03:01+00:00",
-      "hours_ago": 20.4,
+      "when": "2026-12-02T06:59:17+00:00",
+      "hours_ago": 2.6,
       "category": "Ormuz cerrado/amenazado",
       "direction": "bajista",
       "why": "Disrupcion en Ormuz dispara el petroleo -> inflacion y risk-off",
-      "score": -2.31
+      "score": -3.35
+    },
+    {
+      "title": "Natural Gas and Oil Forecast: Brent Eyes $96.51 as Hormuz Mines Lift Oil - FXEmpire",
+      "source": "FXEmpire",
+      "when": "2026-12-02T05:58:34+00:00",
+      "hours_ago": 3.6,
+      "category": "Ormuz cerrado/amenazado",
+      "direction": "bajista",
+      "why": "Disrupcion en Ormuz dispara el petroleo -> inflacion y risk-off",
+      "score": -3.29
+    },
+    {
+      "title": "Oil Prices Extend Gains After Shipping Attacks In Strait Of Hormuz - BusinessToday Malaysia",
+      "source": "BusinessToday Malaysia",
+      "when": "2026-12-02T04:40:50+00:00",
+      "hours_ago": 4.9,
+      "category": "Ormuz cerrado/amenazado",
+      "direction": "bajista",
+      "why": "Disrupcion en Ormuz dispara el petroleo -> inflacion y risk-off",
+      "score": -3.22
+    },
+    {
+      "title": "Oil prices extend gains on shipping attacks in Strait of Hormuz - CNBC",
+      "source": "CNBC",
+      "when": "2026-12-02T04:38:00+00:00",
+      "hours_ago": 4.9,
+      "category": "Ormuz cerrado/amenazado",
+      "direction": "bajista",
+      "why": "Disrupcion en Ormuz dispara el petroleo -> inflacion y risk-off",
+      "score": -3.21
+    },
+    {
+      "title": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Rallies As Three Tankers Hit Mines In Hormuz - FXEmpire",
+      "source": "FXEmpire",
+      "when": "2026-12-02T03:29:00+00:00",
+      "hours_ago": 6.1,
+      "category": "Ormuz cerrado/amenazado",
+      "direction": "bajista",
+      "why": "Disrupcion en Ormuz dispara el petroleo -> inflacion y risk-off",
+      "score": -3.15
+    },
+    {
+      "title": "Senate Democrats Seek Iran War Funding Curbs as US Blockade Faces Export Gaps - kaohoon international",
+      "source": "kaohoon international",
+      "when": "2026-12-02T08:49:36+00:00",
+      "hours_ago": 0.7,
+      "category": "Geopolitica/escalada",
+      "direction": "bajista",
+      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "score": -2.96
+    },
+    {
+      "title": "Middle East latest: Saudi air defences intercept Houthi ballistic missile targeting Jazan region - The National",
+      "source": "The National",
+      "when": "2026-12-02T07:37:45+00:00",
+      "hours_ago": 1.9,
+      "category": "Geopolitica/escalada",
+      "direction": "bajista",
+      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "score": -2.9
+    },
+    {
+      "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade - CNBC",
+      "source": "CNBC",
+      "when": "2026-12-02T06:38:54+00:00",
+      "hours_ago": 2.9,
+      "category": "Geopolitica/escalada",
+      "direction": "bajista",
+      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "score": -2.85
+    },
+    {
+      "title": "Oil Prices Surge 5% After Tankers Hit Mines in Strait of Hormuz; Brent Settles at $94.79 - BigGo Finance",
+      "source": "BigGo Finance",
+      "when": "2026-12-01T21:05:00+00:00",
+      "hours_ago": 12.5,
+      "category": "Ormuz cerrado/amenazado",
+      "direction": "bajista",
+      "why": "Disrupcion en Ormuz dispara el petroleo -> inflacion y risk-off",
+      "score": -2.77
     }
   ],
-  "conclusion": "El contexto de noticias inclina al US100 en sentido bajista (pulso -43/100). Presion bajista por: Fed hawkish (Sesgo hawkish presiona valoraciones tech del US100); Ormuz cerrado/amenazado (Disrupcion en Ormuz dispara el petroleo -> inflacion y risk-off); Geopolitica/escalada (Escalada geopolitica = risk-off, salida de activos de riesgo). Apoyo alcista por: Mercado risk-on (Tono de mercado positivo (risk-on)); Desescalada / acuerdo (Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo); Petroleo a la baja (Petroleo a la baja alivia presion inflacionaria -> apoyo al US100). Recuerda: los titulares geopoliticos pueden revertir el sesgo tecnico en minutos; ajusta riesgo ante eventos vivos.",
-  "raw_count": 504
+  "conclusion": "El contexto de noticias inclina al US100 en sentido bajista (pulso -59/100). Presion bajista por: Ormuz cerrado/amenazado (Disrupcion en Ormuz dispara el petroleo -> inflacion y risk-off); Fed hawkish (Sesgo hawkish presiona valoraciones tech del US100); Petroleo al alza (Petroleo al alza alimenta inflacion y frena al Nasdaq). Apoyo alcista por: Desescalada / acuerdo (Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo); Mercado risk-on (Tono de mercado positivo (risk-on)); Petroleo a la baja (Petroleo a la baja alivia presion inflacionaria -> apoyo al US100). Recuerda: los titulares geopoliticos pueden revertir el sesgo tecnico en minutos; ajusta riesgo ante eventos vivos.",
+  "raw_count": 429
 }
