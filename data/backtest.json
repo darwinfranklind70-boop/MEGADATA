@@ -1,10 +1,10 @@
 {
   "ok": true,
-  "generated_at": "2026-12-01T11:01:44.064090+00:00",
+  "generated_at": "2026-12-02T17:40:29.923944+00:00",
   "period": {
-    "from": "2017-09-19",
-    "to": "2026-11-30",
-    "trading_days": 2292,
+    "from": "2017-09-20",
+    "to": "2026-12-02",
+    "trading_days": 2293,
     "years": 9.1
   },
   "note": "Backtest del nucleo tecnico (5 de 7 factores; sin breadth/sectores). Pesos renormalizados.",
@@ -29,21 +29,21 @@
     },
     {
       "bucket": "Neutral (-22..22)",
-      "n": 719,
-      "avg_fwd_1d": 0.064,
-      "avg_fwd_5d": 0.407,
-      "avg_fwd_10d": 0.828,
-      "avg_fwd_20d": 1.78,
+      "n": 721,
+      "avg_fwd_1d": 0.066,
+      "avg_fwd_5d": 0.404,
+      "avg_fwd_10d": 0.816,
+      "avg_fwd_20d": 1.769,
       "hit_rate_5d": null
     },
     {
       "bucket": "Alcista (22..55)",
-      "n": 1199,
+      "n": 1198,
       "avg_fwd_1d": 0.065,
-      "avg_fwd_5d": 0.367,
+      "avg_fwd_5d": 0.369,
       "avg_fwd_10d": 0.694,
-      "avg_fwd_20d": 1.124,
-      "hit_rate_5d": 61.8
+      "avg_fwd_20d": 1.123,
+      "hit_rate_5d": 61.9
     },
     {
       "bucket": "Alcista fuerte (>=55)",
@@ -57,8 +57,8 @@
   ],
   "corr_bias_vs_fwd5d": -0.026,
   "strategy": {
-    "total_return_pct": 13.6,
-    "buyhold_return_pct": 373.8,
+    "total_return_pct": 13.8,
+    "buyhold_return_pct": 371.7,
     "annualized_pct": 1.4,
     "sharpe": 0.21,
     "max_drawdown_pct": -15.2,
