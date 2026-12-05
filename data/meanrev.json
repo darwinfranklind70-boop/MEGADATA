@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "generated_at": "2026-12-04T11:08:57.672767+00:00",
+  "generated_at": "2026-12-05T03:43:04.949983+00:00",
   "period": {
     "from": "2017-09-21",
-    "to": "2026-12-03",
+    "to": "2026-12-04",
     "years": 9.2
   },
   "grid": {
@@ -42,13 +42,13 @@
         "hold_days": 5
       },
       {
-        "n": 22,
-        "win_rate": 40.9,
-        "avg_trade_pct": 0.536,
-        "avg_win_pct": 6.343,
+        "n": 23,
+        "win_rate": 43.5,
+        "avg_trade_pct": 0.574,
+        "avg_win_pct": 5.851,
         "avg_loss_pct": -3.485,
-        "total_pct": 11.8,
-        "profit_factor": 1.26,
+        "total_pct": 13.2,
+        "profit_factor": 1.29,
         "threshold": -40,
         "hold_days": 10
       },
@@ -75,13 +75,13 @@
         "hold_days": 10
       },
       {
-        "n": 14,
-        "win_rate": 64.3,
-        "avg_trade_pct": 2.787,
-        "avg_win_pct": 8.047,
+        "n": 15,
+        "win_rate": 66.7,
+        "avg_trade_pct": 2.668,
+        "avg_win_pct": 7.342,
         "avg_loss_pct": -6.68,
-        "total_pct": 39.0,
-        "profit_factor": 2.17,
+        "total_pct": 40.0,
+        "profit_factor": 2.2,
         "threshold": -40,
         "hold_days": 20
       },
@@ -215,7 +215,7 @@
     "hold_days": 5
   },
   "base_rate_5d": 0.378,
-  "base_rate_20d": 1.494,
+  "base_rate_20d": 1.493,
   "rating": "long_only",
   "verdict": "CONFIRMADO en el lado LARGO: comprar la caida en sesgo extremo bajista tiene ventaja clara. El lado CORTO NO bate al indice (tiende a subir): operar SOLO largos de reversion. LONG-the-dip: sesgo<= -50, 20d -> +4.91%/trade, 63.6% aciertos, PF 2.84, 11 trades (base del indice +1.49%) ADVERTENCIA: muestra pequeña (pocos eventos extremos en el periodo); efecto grande pero usar con gestion de riesgo, no como sistema de alta frecuencia.",
   "gamma_note": "La confluencia con gamma (entrar largo cerca del PUT WALL, corto cerca del CALL WALL) no se puede backtestear sin historico de opciones, pero se aplica EN VIVO como filtro de mayor conviccion en el detector de setups del dashboard."
