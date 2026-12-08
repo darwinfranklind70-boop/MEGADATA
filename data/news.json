@@ -1,48 +1,48 @@
 {
   "ok": true,
-  "generated_at": "2026-12-08T00:51:56.361954+00:00",
+  "generated_at": "2026-12-08T22:40:34.998608+00:00",
   "source": "Google News RSS (gratis)",
-  "news_pulse": -17.4,
+  "news_pulse": -64.0,
   "label": "bajista",
   "drivers": [
     {
-      "category": "Fed dovish/pausa",
-      "score": 52.55,
-      "direction": "alcista",
-      "why": "Sesgo dovish/pausa de la Fed favorece a las tecnologicas/US100",
-      "n": 29
-    },
-    {
       "category": "Fed hawkish",
-      "score": -38.78,
+      "score": -56.36,
       "direction": "bajista",
       "why": "Sesgo hawkish presiona valoraciones tech del US100",
-      "n": 20
-    },
-    {
-      "category": "Geopolitica/escalada",
-      "score": -20.78,
-      "direction": "bajista",
-      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "n": 9
+      "n": 30
     },
     {
       "category": "Petroleo a la baja",
-      "score": 12.7,
+      "score": 11.51,
       "direction": "alcista",
       "why": "Petroleo a la baja alivia presion inflacionaria -> apoyo al US100",
       "n": 8
     },
     {
       "category": "Aranceles / guerra comercial",
-      "score": -11.49,
+      "score": -11.37,
       "direction": "bajista",
       "why": "Aranceles/limites a chips danan a las tecnologicas del US100",
-      "n": 6
+      "n": 7
+    },
+    {
+      "category": "Geopolitica/escalada",
+      "score": -8.2,
+      "direction": "bajista",
+      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "n": 4
+    },
+    {
+      "category": "Petroleo al alza",
+      "score": -7.0,
+      "direction": "bajista",
+      "why": "Petroleo al alza alimenta inflacion y frena al Nasdaq",
+      "n": 4
     },
     {
       "category": "Ormuz cerrado/amenazado",
-      "score": -9.83,
+      "score": -5.34,
       "direction": "bajista",
       "why": "Disrupcion en Ormuz dispara el petroleo -> inflacion y risk-off",
       "n": 3
@@ -50,126 +50,126 @@
   ],
   "headlines": [
     {
-      "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall - CNBC",
-      "source": "CNBC",
-      "when": "2026-12-07T02:47:00+00:00",
-      "hours_ago": 22.1,
-      "category": "Ormuz cerrado/amenazado",
-      "direction": "bajista",
-      "why": "Disrupcion en Ormuz dispara el petroleo -> inflacion y risk-off",
-      "score": -4.11
-    },
-    {
-      "title": "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap - Bloomberg.com",
+      "title": "Cybersecurity Stocks Are a Rare Haven in Tech Selloff - Bloomberg.com",
       "source": "Bloomberg.com",
-      "when": "2026-12-07T21:04:39+00:00",
-      "hours_ago": 3.8,
+      "when": "2026-12-08T18:40:09+00:00",
+      "hours_ago": 4.0,
       "category": "Tech debil",
       "direction": "bajista",
       "why": "Debilidad tech pesa directamente sobre el US100",
-      "score": -3.28
+      "score": -3.27
     },
     {
-      "title": "Why oil prices have plunged 20% while the Strait of Hormuz is still blocked - Business Insider",
-      "source": "Business Insider",
-      "when": "2026-12-07T18:04:00+00:00",
-      "hours_ago": 6.8,
+      "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran - CNBC",
+      "source": "CNBC",
+      "when": "2026-12-08T07:53:49+00:00",
+      "hours_ago": 14.8,
       "category": "Ormuz cerrado/amenazado",
       "direction": "bajista",
       "why": "Disrupcion en Ormuz dispara el petroleo -> inflacion y risk-off",
-      "score": -3.1
+      "score": -2.64
     },
     {
-      "title": "Iran’s supreme leader has not authorized nuclear talks with US: Nuclear chief - Anadolu Ajansı",
-      "source": "Anadolu Ajansı",
-      "when": "2026-12-07T21:40:50+00:00",
-      "hours_ago": 3.2,
+      "title": "Iran reaffirms nuclear red lines amid calls for diplomacy - Al Jazeera",
+      "source": "Al Jazeera",
+      "when": "2026-12-08T14:40:36+00:00",
+      "hours_ago": 8.0,
       "category": "Geopolitica/escalada",
       "direction": "bajista",
       "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.84
+      "score": -2.6
     },
     {
-      "title": "Khamenei's assassination left Iran without nuclear fatwa: Araghchi - The New Region",
-      "source": "The New Region",
-      "when": "2026-12-07T20:52:12+00:00",
-      "hours_ago": 4.0,
-      "category": "Geopolitica/escalada",
-      "direction": "bajista",
-      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.8
-    },
-    {
-      "title": "Iran War Day 283: CENTCOM Says It Struck Blockade-Violating Tanker - The American Conservative",
-      "source": "The American Conservative",
-      "when": "2026-12-07T17:29:00+00:00",
-      "hours_ago": 7.4,
-      "category": "Geopolitica/escalada",
-      "direction": "bajista",
-      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.63
-    },
-    {
-      "title": "Tanker Attacks Beyond Hormuz Threaten Gulf Oil Export Recovery - Crude Oil Prices Today | OilPrice.com",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "when": "2026-12-07T09:45:00+00:00",
-      "hours_ago": 15.1,
-      "category": "Ormuz cerrado/amenazado",
-      "direction": "bajista",
-      "why": "Disrupcion en Ormuz dispara el petroleo -> inflacion y risk-off",
-      "score": -2.62
-    },
-    {
-      "title": "Six Tankers Attacked in Four Days as U.S. Disables Blockade Runner and Loses F-16 Near Hormuz - gCaptain",
-      "source": "gCaptain",
-      "when": "2026-12-07T16:24:41+00:00",
-      "hours_ago": 8.5,
-      "category": "Geopolitica/escalada",
-      "direction": "bajista",
-      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.58
-    },
-    {
-      "title": "Traders Place $430 Million Bet on Lower Oil Price Before Trump Ceasefire Extension - EnergyNow.com",
-      "source": "EnergyNow.com",
-      "when": "2026-12-07T15:01:29+00:00",
-      "hours_ago": 9.8,
-      "category": "Desescalada / acuerdo",
-      "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.51
-    },
-    {
-      "title": "Congo Reinstates Cobalt Export Ban to Support Prices, Facing Inventory and Geopolitical Challenges - NAI500",
-      "source": "NAI500",
-      "when": "2026-12-08T00:12:31+00:00",
-      "hours_ago": 0.7,
-      "category": "Aranceles / guerra comercial",
-      "direction": "bajista",
-      "why": "Aranceles/limites a chips danan a las tecnologicas del US100",
-      "score": -2.47
-    },
-    {
-      "title": "The Federal Reserve's interest rate decision is imminent! A December rate hike is all but certain, with market focus shifting to how long elevated rates will be maintained. - Moomoo",
-      "source": "Moomoo",
-      "when": "2026-12-07T23:50:28+00:00",
-      "hours_ago": 1.0,
+      "title": "The Unpersuasive Arguments Against a Fed Rate Hike - National Review",
+      "source": "National Review",
+      "when": "2026-12-08T22:28:05+00:00",
+      "hours_ago": 0.2,
       "category": "Fed hawkish",
       "direction": "bajista",
       "why": "Sesgo hawkish presiona valoraciones tech del US100",
-      "score": -2.46
+      "score": -2.49
     },
     {
-      "title": "U.S. Strikes Tanker Trying to Breach Blockade Against Iran - Crude Oil Prices Today | OilPrice.com",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "when": "2026-12-07T13:30:00+00:00",
-      "hours_ago": 11.4,
+      "title": "PREVIEW: Fed expected to raise rates by 25 bps - Breakingthenews.net",
+      "source": "Breakingthenews.net",
+      "when": "2026-12-08T22:20:00+00:00",
+      "hours_ago": 0.3,
+      "category": "Fed hawkish",
+      "direction": "bajista",
+      "why": "Sesgo hawkish presiona valoraciones tech del US100",
+      "score": -2.49
+    },
+    {
+      "title": "McCormick argues against ending the blockade in $38B Iran War - The Center Square",
+      "source": "The Center Square",
+      "when": "2026-12-08T12:21:00+00:00",
+      "hours_ago": 10.3,
       "category": "Geopolitica/escalada",
       "direction": "bajista",
       "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "score": -2.48
+    },
+    {
+      "title": "Fed hikes rates a quarter point to 4.00%-4.25%, new Chair Warsh pledges faster return to 2% inflation - CEO Economy",
+      "source": "CEO Economy",
+      "when": "2026-12-08T21:59:59+00:00",
+      "hours_ago": 0.7,
+      "category": "Fed hawkish",
+      "direction": "bajista",
+      "why": "Sesgo hawkish presiona valoraciones tech del US100",
+      "score": -2.47
+    },
+    {
+      "title": "Gold Price Prediction: Could Another Fed Rate Hike Send Gold Below $3,600? - Coinpaper",
+      "source": "Coinpaper",
+      "when": "2026-12-08T21:08:04+00:00",
+      "hours_ago": 1.5,
+      "category": "Fed hawkish",
+      "direction": "bajista",
+      "why": "Sesgo hawkish presiona valoraciones tech del US100",
+      "score": -2.44
+    },
+    {
+      "title": "Fed prepares to raise rates as debate intensifies over how high they need to go - WCIV",
+      "source": "WCIV",
+      "when": "2026-12-08T21:02:17+00:00",
+      "hours_ago": 1.6,
+      "category": "Fed hawkish",
+      "direction": "bajista",
+      "why": "Sesgo hawkish presiona valoraciones tech del US100",
       "score": -2.43
+    },
+    {
+      "title": "Fed Faces Trump’s Wrath With Another Interest Rate Hike on Tap - Bloomberg.com",
+      "source": "Bloomberg.com",
+      "when": "2026-12-08T21:04:02+00:00",
+      "hours_ago": 1.6,
+      "category": "Fed hawkish",
+      "direction": "bajista",
+      "why": "Sesgo hawkish presiona valoraciones tech del US100",
+      "score": -2.43
+    },
+    {
+      "title": "Trump Towers Popping Up Around the World Amid Tariff Talks—List of Projects - Newsweek",
+      "source": "Newsweek",
+      "when": "2026-12-08T20:57:00+00:00",
+      "hours_ago": 1.7,
+      "category": "Aranceles / guerra comercial",
+      "direction": "bajista",
+      "why": "Aranceles/limites a chips danan a las tecnologicas del US100",
+      "score": -2.43
+    },
+    {
+      "title": "Kevin Warsh is about to raise rates, but the Fed's own models can't agree whether hikes will even fix inflation - Fortune",
+      "source": "Fortune",
+      "when": "2026-12-08T20:19:00+00:00",
+      "hours_ago": 2.4,
+      "category": "Fed hawkish",
+      "direction": "bajista",
+      "why": "Sesgo hawkish presiona valoraciones tech del US100",
+      "score": -2.4
     }
   ],
-  "conclusion": "El contexto de noticias inclina al US100 en sentido bajista (pulso -17/100). Presion bajista por: Fed hawkish (Sesgo hawkish presiona valoraciones tech del US100); Geopolitica/escalada (Escalada geopolitica = risk-off, salida de activos de riesgo); Aranceles / guerra comercial (Aranceles/limites a chips danan a las tecnologicas del US100). Apoyo alcista por: Fed dovish/pausa (Sesgo dovish/pausa de la Fed favorece a las tecnologicas/US100); Petroleo a la baja (Petroleo a la baja alivia presion inflacionaria -> apoyo al US100); Desescalada / acuerdo (Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo). Recuerda: los titulares geopoliticos pueden revertir el sesgo tecnico en minutos; ajusta riesgo ante eventos vivos.",
-  "raw_count": 546
+  "conclusion": "El contexto de noticias inclina al US100 en sentido bajista (pulso -64/100). Presion bajista por: Fed hawkish (Sesgo hawkish presiona valoraciones tech del US100); Aranceles / guerra comercial (Aranceles/limites a chips danan a las tecnologicas del US100); Geopolitica/escalada (Escalada geopolitica = risk-off, salida de activos de riesgo). Apoyo alcista por: Petroleo a la baja (Petroleo a la baja alivia presion inflacionaria -> apoyo al US100); Fed dovish/pausa (Sesgo dovish/pausa de la Fed favorece a las tecnologicas/US100); Desescalada / acuerdo (Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo). Recuerda: los titulares geopoliticos pueden revertir el sesgo tecnico en minutos; ajusta riesgo ante eventos vivos.",
+  "raw_count": 503
 }
