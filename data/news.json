@@ -1,98 +1,68 @@
 {
   "ok": true,
-  "generated_at": "2026-12-11T04:51:08.188298+00:00",
+  "generated_at": "2026-12-12T04:38:03.261829+00:00",
   "source": "Google News RSS (gratis)",
-  "news_pulse": 3.8,
-  "label": "neutral",
+  "news_pulse": 24.5,
+  "label": "alcista",
   "drivers": [
     {
       "category": "Desescalada / acuerdo",
-      "score": 75.09,
+      "score": 73.57,
       "direction": "alcista",
       "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "n": 28
-    },
-    {
-      "category": "Fed hawkish",
-      "score": -41.06,
-      "direction": "bajista",
-      "why": "Sesgo hawkish presiona valoraciones tech del US100",
-      "n": 23
-    },
-    {
-      "category": "Geopolitica/escalada",
-      "score": -17.93,
-      "direction": "bajista",
-      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "n": 7
+      "n": 37
     },
     {
       "category": "Petroleo a la baja",
-      "score": 16.23,
+      "score": 58.57,
       "direction": "alcista",
       "why": "Petroleo a la baja alivia presion inflacionaria -> apoyo al US100",
-      "n": 11
+      "n": 42
     },
     {
-      "category": "Aranceles / guerra comercial",
-      "score": -9.67,
+      "category": "Fed hawkish",
+      "score": -43.23,
       "direction": "bajista",
-      "why": "Aranceles/limites a chips danan a las tecnologicas del US100",
-      "n": 5
+      "why": "Sesgo hawkish presiona valoraciones tech del US100",
+      "n": 31
+    },
+    {
+      "category": "Geopolitica/escalada",
+      "score": -17.97,
+      "direction": "bajista",
+      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "n": 8
     },
     {
       "category": "Mercado risk-off",
-      "score": -8.8,
+      "score": -11.38,
       "direction": "bajista",
       "why": "Tono de mercado negativo (risk-off)",
-      "n": 7
+      "n": 10
+    },
+    {
+      "category": "Fed dovish/pausa",
+      "score": 6.86,
+      "direction": "alcista",
+      "why": "Sesgo dovish/pausa de la Fed favorece a las tecnologicas/US100",
+      "n": 3
     }
   ],
   "headlines": [
     {
-      "title": "Crude Oil Futures Plunge as U.S. House Resolution Restricting Iran War and Netanyahu's Departure Strip Away Geopolitical Premium - BigGo Finance",
-      "source": "BigGo Finance",
-      "when": "2026-12-11T02:56:00+00:00",
-      "hours_ago": 1.9,
-      "category": "Desescalada / acuerdo",
-      "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 4.65
-    },
-    {
-      "title": "Core CPI rises, Federal Reserve hikes rates, Nvidia cuts Huang pay to just $1 - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-10T14:41:04+00:00",
-      "hours_ago": 14.2,
+      "title": "Bill Ackman is worried the Fed’s rate hike is a recession-size mistake—and some on Wall Street are inclined to agree - Fortune",
+      "source": "Fortune",
+      "when": "2026-12-11T12:06:00+00:00",
+      "hours_ago": 16.5,
       "category": "Fed hawkish",
       "direction": "bajista",
       "why": "Sesgo hawkish presiona valoraciones tech del US100",
-      "score": -3.82
+      "score": -3.62
     },
     {
-      "title": "Asian Markets Slide as Tech Selloff, Fed Concerns Weigh - WSJ",
-      "source": "WSJ",
-      "when": "2026-12-11T02:33:00+00:00",
-      "hours_ago": 2.3,
-      "category": "Tech debil",
-      "direction": "bajista",
-      "why": "Debilidad tech pesa directamente sobre el US100",
-      "score": -3.37
-    },
-    {
-      "title": "U.S. House advances resolution to halt Iran war as government shutdown looms - CNBC",
-      "source": "CNBC",
-      "when": "2026-12-11T04:27:00+00:00",
-      "hours_ago": 0.4,
-      "category": "Desescalada / acuerdo",
-      "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.98
-    },
-    {
-      "title": "US House backs resolution to end Iran war, four Republicans break ranks - The Times of India",
-      "source": "The Times of India",
-      "when": "2026-12-11T01:43:00+00:00",
+      "title": "Trump announces 'Holiday Ceasefire' between Russia and Ukraine after call with Putin - Daily Finland",
+      "source": "Daily Finland",
+      "when": "2026-12-12T01:31:16+00:00",
       "hours_ago": 3.1,
       "category": "Desescalada / acuerdo",
       "direction": "alcista",
@@ -100,76 +70,106 @@
       "score": 2.84
     },
     {
-      "title": "Lawmakers Question NORAD Nominee over Deadly Aerial Attack in Iran War - Air & Space Forces Magazine",
-      "source": "Air & Space Forces Magazine",
-      "when": "2026-12-11T01:08:03+00:00",
-      "hours_ago": 3.7,
+      "title": "Oil price falls sharply on hopes for easing Middle East tensions - The Times",
+      "source": "The Times",
+      "when": "2026-12-11T09:53:49+00:00",
+      "hours_ago": 18.7,
+      "category": "Fed dovish/pausa",
+      "direction": "alcista",
+      "why": "Sesgo dovish/pausa de la Fed favorece a las tecnologicas/US100",
+      "score": 2.82
+    },
+    {
+      "title": "NORTHCOM nominee faces questions on Iran war, deadly Port Shuaiba attack - Military Times",
+      "source": "Military Times",
+      "when": "2026-12-11T21:58:14+00:00",
+      "hours_ago": 6.7,
       "category": "Geopolitica/escalada",
       "direction": "bajista",
       "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.81
+      "score": -2.67
     },
     {
-      "title": "Head of Nuclear Watchdog Calls War With Iran a ‘Waste of Time’ - The New York Times",
+      "title": "NORTHCOM nominee faces questions on Iran war, deadly Port Shuaiba attack - Army Times",
+      "source": "Army Times",
+      "when": "2026-12-11T21:58:14+00:00",
+      "hours_ago": 6.7,
+      "category": "Geopolitica/escalada",
+      "direction": "bajista",
+      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "score": -2.67
+    },
+    {
+      "title": "Trump Announces Ukraine Ceasefire Over Russia’s Christmas After Putin Call - WSJ",
+      "source": "WSJ",
+      "when": "2026-12-11T21:56:00+00:00",
+      "hours_ago": 6.7,
+      "category": "Desescalada / acuerdo",
+      "direction": "alcista",
+      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
+      "score": 2.66
+    },
+    {
+      "title": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War - The New York Times",
       "source": "The New York Times",
-      "when": "2026-12-11T01:00:07+00:00",
-      "hours_ago": 3.9,
+      "when": "2026-12-11T21:05:26+00:00",
+      "hours_ago": 7.5,
+      "category": "Desescalada / acuerdo",
+      "direction": "alcista",
+      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
+      "score": 2.62
+    },
+    {
+      "title": "Trump Says America And China Will Extend Their Trade Truce. Xi Is Heading To Florida, But Beijing Isn't Making The Same Promise. - International Business Times",
+      "source": "International Business Times",
+      "when": "2026-12-11T21:04:34+00:00",
+      "hours_ago": 7.6,
+      "category": "Desescalada / acuerdo",
+      "direction": "alcista",
+      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
+      "score": 2.62
+    },
+    {
+      "title": "IAEA chief calls Iran war 'mistake,' says had little effect on nuclear program - report - The Jerusalem Post",
+      "source": "The Jerusalem Post",
+      "when": "2026-12-11T20:43:57+00:00",
+      "hours_ago": 7.9,
       "category": "Geopolitica/escalada",
       "direction": "bajista",
       "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.81
+      "score": -2.6
     },
     {
-      "title": "Trump Says US-China Trade Truce Will Be Extended Ahead Of G20 - BusinessToday Malaysia",
-      "source": "BusinessToday Malaysia",
-      "when": "2026-12-11T00:39:31+00:00",
-      "hours_ago": 4.2,
+      "title": "Russia hits Ukraine buses, killing 25, as Putin agrees to holiday truce - Le Monde.fr",
+      "source": "Le Monde.fr",
+      "when": "2026-12-11T20:37:23+00:00",
+      "hours_ago": 8.0,
       "category": "Desescalada / acuerdo",
       "direction": "alcista",
       "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.79
+      "score": 2.6
     },
     {
-      "title": "US House backs resolution seeking to end Iran war - ABC News & Headlines – Australian Broadcasting Corporation",
-      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-      "when": "2026-12-11T00:18:39+00:00",
-      "hours_ago": 4.5,
+      "title": "Zelensky, Trump hold phone call following holiday ceasefire announcement, US leader invited to Ukraine - The Kyiv Independent",
+      "source": "The Kyiv Independent",
+      "when": "2026-12-11T19:51:53+00:00",
+      "hours_ago": 8.8,
       "category": "Desescalada / acuerdo",
       "direction": "alcista",
       "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.77
+      "score": 2.56
     },
     {
-      "title": "Top general grilled by senators about deadly Kuwait attack early in Iran war - CBS News",
-      "source": "CBS News",
-      "when": "2026-12-11T00:10:57+00:00",
-      "hours_ago": 4.7,
-      "category": "Geopolitica/escalada",
-      "direction": "bajista",
-      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.77
-    },
-    {
-      "title": "House approves another resolution to stop Iran war - Stars and Stripes",
-      "source": "Stars and Stripes",
-      "when": "2026-12-10T23:50:37+00:00",
-      "hours_ago": 5.0,
+      "title": "Zelensky, Trump hold phone call following holiday ceasefire announcement - Yahoo",
+      "source": "Yahoo",
+      "when": "2026-12-11T19:51:53+00:00",
+      "hours_ago": 8.8,
       "category": "Desescalada / acuerdo",
       "direction": "alcista",
       "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.75
-    },
-    {
-      "title": "House passes Iran war powers resolution, despite falling GOP support - Jewish Insider",
-      "source": "Jewish Insider",
-      "when": "2026-12-10T23:46:44+00:00",
-      "hours_ago": 5.1,
-      "category": "Desescalada / acuerdo",
-      "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.75
+      "score": 2.56
     }
   ],
-  "conclusion": "El contexto de noticias inclina al US100 en sentido neutral (pulso +4/100). Presion bajista por: Fed hawkish (Sesgo hawkish presiona valoraciones tech del US100); Geopolitica/escalada (Escalada geopolitica = risk-off, salida de activos de riesgo); Aranceles / guerra comercial (Aranceles/limites a chips danan a las tecnologicas del US100). Apoyo alcista por: Desescalada / acuerdo (Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo); Petroleo a la baja (Petroleo a la baja alivia presion inflacionaria -> apoyo al US100); Fed dovish/pausa (Sesgo dovish/pausa de la Fed favorece a las tecnologicas/US100). Recuerda: los titulares geopoliticos pueden revertir el sesgo tecnico en minutos; ajusta riesgo ante eventos vivos.",
-  "raw_count": 458
+  "conclusion": "El contexto de noticias inclina al US100 en sentido alcista (pulso +25/100). Presion bajista por: Fed hawkish (Sesgo hawkish presiona valoraciones tech del US100); Geopolitica/escalada (Escalada geopolitica = risk-off, salida de activos de riesgo); Mercado risk-off (Tono de mercado negativo (risk-off)). Apoyo alcista por: Desescalada / acuerdo (Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo); Petroleo a la baja (Petroleo a la baja alivia presion inflacionaria -> apoyo al US100); Fed dovish/pausa (Sesgo dovish/pausa de la Fed favorece a las tecnologicas/US100). Recuerda: los titulares geopoliticos pueden revertir el sesgo tecnico en minutos; ajusta riesgo ante eventos vivos.",
+  "raw_count": 565
 }
