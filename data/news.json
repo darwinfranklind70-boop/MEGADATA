@@ -1,175 +1,175 @@
 {
   "ok": true,
-  "generated_at": "2026-12-12T04:38:03.261829+00:00",
+  "generated_at": "2026-12-15T08:59:18.732970+00:00",
   "source": "Google News RSS (gratis)",
-  "news_pulse": 24.5,
-  "label": "alcista",
+  "news_pulse": -26.7,
+  "label": "bajista",
   "drivers": [
     {
-      "category": "Desescalada / acuerdo",
-      "score": 73.57,
+      "category": "Acuerdo comercial",
+      "score": 31.63,
       "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "n": 37
-    },
-    {
-      "category": "Petroleo a la baja",
-      "score": 58.57,
-      "direction": "alcista",
-      "why": "Petroleo a la baja alivia presion inflacionaria -> apoyo al US100",
-      "n": 42
-    },
-    {
-      "category": "Fed hawkish",
-      "score": -43.23,
-      "direction": "bajista",
-      "why": "Sesgo hawkish presiona valoraciones tech del US100",
-      "n": 31
+      "why": "Distension comercial favorece a las tecnologicas",
+      "n": 19
     },
     {
       "category": "Geopolitica/escalada",
-      "score": -17.97,
+      "score": -31.02,
       "direction": "bajista",
       "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "n": 8
+      "n": 14
     },
     {
-      "category": "Mercado risk-off",
-      "score": -11.38,
+      "category": "Fed hawkish",
+      "score": -20.96,
       "direction": "bajista",
-      "why": "Tono de mercado negativo (risk-off)",
+      "why": "Sesgo hawkish presiona valoraciones tech del US100",
       "n": 10
     },
     {
-      "category": "Fed dovish/pausa",
-      "score": 6.86,
+      "category": "Mercado risk-off",
+      "score": -19.87,
+      "direction": "bajista",
+      "why": "Tono de mercado negativo (risk-off)",
+      "n": 16
+    },
+    {
+      "category": "Desescalada / acuerdo",
+      "score": 13.63,
       "direction": "alcista",
-      "why": "Sesgo dovish/pausa de la Fed favorece a las tecnologicas/US100",
-      "n": 3
+      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
+      "n": 6
+    },
+    {
+      "category": "Petroleo a la baja",
+      "score": 9.08,
+      "direction": "alcista",
+      "why": "Petroleo a la baja alivia presion inflacionaria -> apoyo al US100",
+      "n": 6
     }
   ],
   "headlines": [
     {
-      "title": "Bill Ackman is worried the Fed’s rate hike is a recession-size mistake—and some on Wall Street are inclined to agree - Fortune",
-      "source": "Fortune",
-      "when": "2026-12-11T12:06:00+00:00",
-      "hours_ago": 16.5,
+      "title": "Bill Ackman Sounds Recession Alarm, Says Fed’s Latest Rate Hike Could Push US Economy Over the Edge - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-14T19:00:05+00:00",
+      "hours_ago": 14.0,
       "category": "Fed hawkish",
       "direction": "bajista",
       "why": "Sesgo hawkish presiona valoraciones tech del US100",
-      "score": -3.62
+      "score": -3.83
     },
     {
-      "title": "Trump announces 'Holiday Ceasefire' between Russia and Ukraine after call with Putin - Daily Finland",
-      "source": "Daily Finland",
-      "when": "2026-12-12T01:31:16+00:00",
-      "hours_ago": 3.1,
+      "title": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Rebounds As Tankers Hit Mines In Hormuz - FXEmpire",
+      "source": "FXEmpire",
+      "when": "2026-12-15T03:00:00+00:00",
+      "hours_ago": 6.0,
+      "category": "Ormuz cerrado/amenazado",
+      "direction": "bajista",
+      "why": "Disrupcion en Ormuz dispara el petroleo -> inflacion y risk-off",
+      "score": -3.15
+    },
+    {
+      "title": "Trump, Xi set for trade talks as US-China truce nears expiry - The Business Standard",
+      "source": "The Business Standard",
+      "when": "2026-12-15T07:46:07+00:00",
+      "hours_ago": 1.2,
       "category": "Desescalada / acuerdo",
       "direction": "alcista",
       "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.84
+      "score": 2.94
     },
     {
-      "title": "Oil price falls sharply on hopes for easing Middle East tensions - The Times",
-      "source": "The Times",
-      "when": "2026-12-11T09:53:49+00:00",
-      "hours_ago": 18.7,
-      "category": "Fed dovish/pausa",
-      "direction": "alcista",
-      "why": "Sesgo dovish/pausa de la Fed favorece a las tecnologicas/US100",
-      "score": 2.82
-    },
-    {
-      "title": "NORTHCOM nominee faces questions on Iran war, deadly Port Shuaiba attack - Military Times",
-      "source": "Military Times",
-      "when": "2026-12-11T21:58:14+00:00",
-      "hours_ago": 6.7,
+      "title": "Israel strikes Lebanon in first attack under new Eisenkot government - Al Jazeera",
+      "source": "Al Jazeera",
+      "when": "2026-12-15T02:24:53+00:00",
+      "hours_ago": 6.6,
       "category": "Geopolitica/escalada",
       "direction": "bajista",
       "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
       "score": -2.67
     },
     {
-      "title": "NORTHCOM nominee faces questions on Iran war, deadly Port Shuaiba attack - Army Times",
-      "source": "Army Times",
-      "when": "2026-12-11T21:58:14+00:00",
-      "hours_ago": 6.7,
+      "title": "Iran orders strikes on US ships in naval blockade - NewsNation",
+      "source": "NewsNation",
+      "when": "2026-12-15T02:03:41+00:00",
+      "hours_ago": 6.9,
       "category": "Geopolitica/escalada",
       "direction": "bajista",
       "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.67
+      "score": -2.65
     },
     {
-      "title": "Trump Announces Ukraine Ceasefire Over Russia’s Christmas After Putin Call - WSJ",
+      "title": "Exclusive | General Atomics to Reopen Reaper Drone Production After U.S. Losses in Iran War - WSJ",
       "source": "WSJ",
-      "when": "2026-12-11T21:56:00+00:00",
-      "hours_ago": 6.7,
-      "category": "Desescalada / acuerdo",
-      "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.66
-    },
-    {
-      "title": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War - The New York Times",
-      "source": "The New York Times",
-      "when": "2026-12-11T21:05:26+00:00",
+      "when": "2026-12-15T01:32:00+00:00",
       "hours_ago": 7.5,
       "category": "Desescalada / acuerdo",
       "direction": "alcista",
       "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.62
+      "score": 2.63
     },
     {
-      "title": "Trump Says America And China Will Extend Their Trade Truce. Xi Is Heading To Florida, But Beijing Isn't Making The Same Promise. - International Business Times",
-      "source": "International Business Times",
-      "when": "2026-12-11T21:04:34+00:00",
-      "hours_ago": 7.6,
-      "category": "Desescalada / acuerdo",
-      "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.62
+      "title": "Oil Price Forecast — WTI ($78.33, +1.5%) $81.90, Brent ($86.00, +1.5%) $90.20 Upside Targets on Hormuz Mines - TradingNEWS",
+      "source": "TradingNEWS",
+      "when": "2026-12-14T17:51:32+00:00",
+      "hours_ago": 15.1,
+      "category": "Ormuz cerrado/amenazado",
+      "direction": "bajista",
+      "why": "Disrupcion en Ormuz dispara el petroleo -> inflacion y risk-off",
+      "score": -2.62
     },
     {
-      "title": "IAEA chief calls Iran war 'mistake,' says had little effect on nuclear program - report - The Jerusalem Post",
-      "source": "The Jerusalem Post",
-      "when": "2026-12-11T20:43:57+00:00",
-      "hours_ago": 7.9,
+      "title": "What to know about Israel's newly launched commission of inquiry into the Oct. 7 attack - PBS",
+      "source": "PBS",
+      "when": "2026-12-14T23:24:03+00:00",
+      "hours_ago": 9.6,
       "category": "Geopolitica/escalada",
       "direction": "bajista",
       "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.6
+      "score": -2.52
     },
     {
-      "title": "Russia hits Ukraine buses, killing 25, as Putin agrees to holiday truce - Le Monde.fr",
-      "source": "Le Monde.fr",
-      "when": "2026-12-11T20:37:23+00:00",
-      "hours_ago": 8.0,
+      "title": "Iran threatens to break US blockade, Trump defends military action - Iran International",
+      "source": "Iran International",
+      "when": "2026-12-14T23:22:24+00:00",
+      "hours_ago": 9.6,
+      "category": "Geopolitica/escalada",
+      "direction": "bajista",
+      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "score": -2.52
+    },
+    {
+      "title": "Israel Approves Commission to Investigate October 7 Attack and Subsequent Gaza War: how 31 outlets framed it - NewsCord",
+      "source": "NewsCord",
+      "when": "2026-12-14T23:26:11+00:00",
+      "hours_ago": 9.6,
+      "category": "Geopolitica/escalada",
+      "direction": "bajista",
+      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "score": -2.52
+    },
+    {
+      "title": "At G20, Trump announces Christmas ceasefire between Russia, Ukraine - ABC News - Breaking News, Latest News and Videos",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "when": "2026-12-14T22:28:20+00:00",
+      "hours_ago": 10.5,
       "category": "Desescalada / acuerdo",
       "direction": "alcista",
       "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.6
+      "score": 2.47
     },
     {
-      "title": "Zelensky, Trump hold phone call following holiday ceasefire announcement, US leader invited to Ukraine - The Kyiv Independent",
-      "source": "The Kyiv Independent",
-      "when": "2026-12-11T19:51:53+00:00",
-      "hours_ago": 8.8,
-      "category": "Desescalada / acuerdo",
-      "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.56
-    },
-    {
-      "title": "Zelensky, Trump hold phone call following holiday ceasefire announcement - Yahoo",
-      "source": "Yahoo",
-      "when": "2026-12-11T19:51:53+00:00",
-      "hours_ago": 8.8,
-      "category": "Desescalada / acuerdo",
-      "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.56
+      "title": "US fends off Iran strike on American forces in Kuwait at dawn after Hengam Island attack - Fox News",
+      "source": "Fox News",
+      "when": "2026-12-14T22:26:54+00:00",
+      "hours_ago": 10.5,
+      "category": "Geopolitica/escalada",
+      "direction": "bajista",
+      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "score": -2.47
     }
   ],
-  "conclusion": "El contexto de noticias inclina al US100 en sentido alcista (pulso +25/100). Presion bajista por: Fed hawkish (Sesgo hawkish presiona valoraciones tech del US100); Geopolitica/escalada (Escalada geopolitica = risk-off, salida de activos de riesgo); Mercado risk-off (Tono de mercado negativo (risk-off)). Apoyo alcista por: Desescalada / acuerdo (Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo); Petroleo a la baja (Petroleo a la baja alivia presion inflacionaria -> apoyo al US100); Fed dovish/pausa (Sesgo dovish/pausa de la Fed favorece a las tecnologicas/US100). Recuerda: los titulares geopoliticos pueden revertir el sesgo tecnico en minutos; ajusta riesgo ante eventos vivos.",
-  "raw_count": 565
+  "conclusion": "El contexto de noticias inclina al US100 en sentido bajista (pulso -27/100). Presion bajista por: Geopolitica/escalada (Escalada geopolitica = risk-off, salida de activos de riesgo); Fed hawkish (Sesgo hawkish presiona valoraciones tech del US100); Mercado risk-off (Tono de mercado negativo (risk-off)). Apoyo alcista por: Acuerdo comercial (Distension comercial favorece a las tecnologicas); Desescalada / acuerdo (Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo); Petroleo a la baja (Petroleo a la baja alivia presion inflacionaria -> apoyo al US100). Recuerda: los titulares geopoliticos pueden revertir el sesgo tecnico en minutos; ajusta riesgo ante eventos vivos.",
+  "raw_count": 538
 }
