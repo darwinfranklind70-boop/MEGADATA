@@ -1,175 +1,175 @@
 {
   "ok": true,
-  "generated_at": "2026-12-15T08:59:18.732970+00:00",
+  "generated_at": "2026-12-16T05:17:15.985620+00:00",
   "source": "Google News RSS (gratis)",
-  "news_pulse": -26.7,
+  "news_pulse": -8.5,
   "label": "bajista",
   "drivers": [
     {
+      "category": "Mercado risk-off",
+      "score": -24.03,
+      "direction": "bajista",
+      "why": "Tono de mercado negativo (risk-off)",
+      "n": 19
+    },
+    {
       "category": "Acuerdo comercial",
-      "score": 31.63,
+      "score": 21.36,
       "direction": "alcista",
       "why": "Distension comercial favorece a las tecnologicas",
       "n": 19
     },
     {
       "category": "Geopolitica/escalada",
-      "score": -31.02,
+      "score": -21.22,
       "direction": "bajista",
       "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "n": 14
-    },
-    {
-      "category": "Fed hawkish",
-      "score": -20.96,
-      "direction": "bajista",
-      "why": "Sesgo hawkish presiona valoraciones tech del US100",
-      "n": 10
-    },
-    {
-      "category": "Mercado risk-off",
-      "score": -19.87,
-      "direction": "bajista",
-      "why": "Tono de mercado negativo (risk-off)",
-      "n": 16
-    },
-    {
-      "category": "Desescalada / acuerdo",
-      "score": 13.63,
-      "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "n": 6
+      "n": 12
     },
     {
       "category": "Petroleo a la baja",
-      "score": 9.08,
+      "score": 19.02,
       "direction": "alcista",
       "why": "Petroleo a la baja alivia presion inflacionaria -> apoyo al US100",
-      "n": 6
+      "n": 13
+    },
+    {
+      "category": "Fed hawkish",
+      "score": -17.54,
+      "direction": "bajista",
+      "why": "Sesgo hawkish presiona valoraciones tech del US100",
+      "n": 11
+    },
+    {
+      "category": "Desescalada / acuerdo",
+      "score": 12.31,
+      "direction": "alcista",
+      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
+      "n": 7
     }
   ],
   "headlines": [
     {
-      "title": "Bill Ackman Sounds Recession Alarm, Says Fed’s Latest Rate Hike Could Push US Economy Over the Edge - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-14T19:00:05+00:00",
-      "hours_ago": 14.0,
-      "category": "Fed hawkish",
+      "title": "Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes - Fox News",
+      "source": "Fox News",
+      "when": "2026-12-16T01:58:26+00:00",
+      "hours_ago": 3.3,
+      "category": "Geopolitica/escalada",
       "direction": "bajista",
-      "why": "Sesgo hawkish presiona valoraciones tech del US100",
-      "score": -3.83
+      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "score": -2.83
     },
     {
-      "title": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Rebounds As Tankers Hit Mines In Hormuz - FXEmpire",
-      "source": "FXEmpire",
-      "when": "2026-12-15T03:00:00+00:00",
-      "hours_ago": 6.0,
+      "title": "Qatari LNG Tanker Damaged as Fresh Attacks Hit Hormuz Shipping - gCaptain",
+      "source": "gCaptain",
+      "when": "2026-12-15T17:03:09+00:00",
+      "hours_ago": 12.2,
       "category": "Ormuz cerrado/amenazado",
       "direction": "bajista",
       "why": "Disrupcion en Ormuz dispara el petroleo -> inflacion y risk-off",
-      "score": -3.15
+      "score": -2.79
     },
     {
-      "title": "Trump, Xi set for trade talks as US-China truce nears expiry - The Business Standard",
-      "source": "The Business Standard",
-      "when": "2026-12-15T07:46:07+00:00",
-      "hours_ago": 1.2,
-      "category": "Desescalada / acuerdo",
-      "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.94
-    },
-    {
-      "title": "Israel strikes Lebanon in first attack under new Eisenkot government - Al Jazeera",
-      "source": "Al Jazeera",
-      "when": "2026-12-15T02:24:53+00:00",
-      "hours_ago": 6.6,
+      "title": "Trump claims US 'essentially won the war' in Iran, vows it will 'never' have nuclear weapon - Anadolu Ajansı",
+      "source": "Anadolu Ajansı",
+      "when": "2026-12-15T23:46:43+00:00",
+      "hours_ago": 5.5,
       "category": "Geopolitica/escalada",
       "direction": "bajista",
       "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.67
+      "score": -2.72
     },
     {
-      "title": "Iran orders strikes on US ships in naval blockade - NewsNation",
-      "source": "NewsNation",
-      "when": "2026-12-15T02:03:41+00:00",
-      "hours_ago": 6.9,
-      "category": "Geopolitica/escalada",
-      "direction": "bajista",
-      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.65
-    },
-    {
-      "title": "Exclusive | General Atomics to Reopen Reaper Drone Production After U.S. Losses in Iran War - WSJ",
-      "source": "WSJ",
-      "when": "2026-12-15T01:32:00+00:00",
-      "hours_ago": 7.5,
+      "title": "General Atomics reopens Reaper drone production following Iran war losses - Washington Examiner",
+      "source": "Washington Examiner",
+      "when": "2026-12-15T21:56:19+00:00",
+      "hours_ago": 7.3,
       "category": "Desescalada / acuerdo",
       "direction": "alcista",
       "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
       "score": 2.63
     },
     {
-      "title": "Oil Price Forecast — WTI ($78.33, +1.5%) $81.90, Brent ($86.00, +1.5%) $90.20 Upside Targets on Hormuz Mines - TradingNEWS",
-      "source": "TradingNEWS",
-      "when": "2026-12-14T17:51:32+00:00",
-      "hours_ago": 15.1,
-      "category": "Ormuz cerrado/amenazado",
-      "direction": "bajista",
-      "why": "Disrupcion en Ormuz dispara el petroleo -> inflacion y risk-off",
-      "score": -2.62
-    },
-    {
-      "title": "What to know about Israel's newly launched commission of inquiry into the Oct. 7 attack - PBS",
-      "source": "PBS",
-      "when": "2026-12-14T23:24:03+00:00",
-      "hours_ago": 9.6,
+      "title": "Prediction: 2 Nuclear Stocks That Will Be Worth More Than Oklo 5 Years From Now - Nasdaq",
+      "source": "Nasdaq",
+      "when": "2026-12-15T20:05:00+00:00",
+      "hours_ago": 9.2,
       "category": "Geopolitica/escalada",
       "direction": "bajista",
       "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.52
+      "score": -2.54
     },
     {
-      "title": "Iran threatens to break US blockade, Trump defends military action - Iran International",
-      "source": "Iran International",
-      "when": "2026-12-14T23:22:24+00:00",
-      "hours_ago": 9.6,
-      "category": "Geopolitica/escalada",
+      "title": "U.S. stock futures fall as rate hike fears, tech losses batter Wall St - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-16T01:45:00+00:00",
+      "hours_ago": 3.5,
+      "category": "Fed hawkish",
       "direction": "bajista",
-      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.52
+      "why": "Sesgo hawkish presiona valoraciones tech del US100",
+      "score": -2.35
     },
     {
-      "title": "Israel Approves Commission to Investigate October 7 Attack and Subsequent Gaza War: how 31 outlets framed it - NewsCord",
-      "source": "NewsCord",
-      "when": "2026-12-14T23:26:11+00:00",
-      "hours_ago": 9.6,
-      "category": "Geopolitica/escalada",
-      "direction": "bajista",
-      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.52
-    },
-    {
-      "title": "At G20, Trump announces Christmas ceasefire between Russia, Ukraine - ABC News - Breaking News, Latest News and Videos",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "when": "2026-12-14T22:28:20+00:00",
-      "hours_ago": 10.5,
+      "title": "Trump And Xi Set For Talks As Trade Truce Nears Expiry - Arise News",
+      "source": "Arise News",
+      "when": "2026-12-15T11:17:29+00:00",
+      "hours_ago": 18.0,
       "category": "Desescalada / acuerdo",
       "direction": "alcista",
       "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.47
+      "score": 2.1
     },
     {
-      "title": "US fends off Iran strike on American forces in Kuwait at dawn after Hengam Island attack - Fox News",
-      "source": "Fox News",
-      "when": "2026-12-14T22:26:54+00:00",
-      "hours_ago": 10.5,
-      "category": "Geopolitica/escalada",
+      "title": "Is the US heading for a recession? Goldman raises its odds to 20% but does not expect one - Nacionale",
+      "source": "Nacionale",
+      "when": "2026-12-15T19:31:20+00:00",
+      "hours_ago": 9.8,
+      "category": "Recesion / debilidad",
       "direction": "bajista",
-      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.47
+      "why": "Temor de recesion pesa sobre las acciones",
+      "score": -2.09
+    },
+    {
+      "title": "Trump Say Fed Should 'Wise Up' and Lower Rates - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-15T22:35:51+00:00",
+      "hours_ago": 6.7,
+      "category": "Fed dovish/pausa",
+      "direction": "alcista",
+      "why": "Sesgo dovish/pausa de la Fed favorece a las tecnologicas/US100",
+      "score": 2.04
+    },
+    {
+      "title": "Trump says economy would be better if Fed cut rates - Breakingthenews.net",
+      "source": "Breakingthenews.net",
+      "when": "2026-12-15T22:25:00+00:00",
+      "hours_ago": 6.9,
+      "category": "Fed dovish/pausa",
+      "direction": "alcista",
+      "why": "Sesgo dovish/pausa de la Fed favorece a las tecnologicas/US100",
+      "score": 2.04
+    },
+    {
+      "title": "UK Hits Russia With New Sanctions Over Energy Cyberattack - Crude Oil Prices Today | OilPrice.com",
+      "source": "Crude Oil Prices Today | OilPrice.com",
+      "when": "2026-12-15T17:00:00+00:00",
+      "hours_ago": 12.3,
+      "category": "Diplomacia rota",
+      "direction": "bajista",
+      "why": "Ruptura de negociaciones aumenta la incertidumbre",
+      "score": -1.99
+    },
+    {
+      "title": "US wholesale inflation falls in November, but could rising core prices force another Fed rate hike in Janu - The Economic Times",
+      "source": "The Economic Times",
+      "when": "2026-12-15T15:58:45+00:00",
+      "hours_ago": 13.3,
+      "category": "Fed hawkish",
+      "direction": "bajista",
+      "why": "Sesgo hawkish presiona valoraciones tech del US100",
+      "score": -1.95
     }
   ],
-  "conclusion": "El contexto de noticias inclina al US100 en sentido bajista (pulso -27/100). Presion bajista por: Geopolitica/escalada (Escalada geopolitica = risk-off, salida de activos de riesgo); Fed hawkish (Sesgo hawkish presiona valoraciones tech del US100); Mercado risk-off (Tono de mercado negativo (risk-off)). Apoyo alcista por: Acuerdo comercial (Distension comercial favorece a las tecnologicas); Desescalada / acuerdo (Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo); Petroleo a la baja (Petroleo a la baja alivia presion inflacionaria -> apoyo al US100). Recuerda: los titulares geopoliticos pueden revertir el sesgo tecnico en minutos; ajusta riesgo ante eventos vivos.",
-  "raw_count": 538
+  "conclusion": "El contexto de noticias inclina al US100 en sentido bajista (pulso -9/100). Presion bajista por: Mercado risk-off (Tono de mercado negativo (risk-off)); Geopolitica/escalada (Escalada geopolitica = risk-off, salida de activos de riesgo); Fed hawkish (Sesgo hawkish presiona valoraciones tech del US100). Apoyo alcista por: Acuerdo comercial (Distension comercial favorece a las tecnologicas); Petroleo a la baja (Petroleo a la baja alivia presion inflacionaria -> apoyo al US100); Desescalada / acuerdo (Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo). Recuerda: los titulares geopoliticos pueden revertir el sesgo tecnico en minutos; ajusta riesgo ante eventos vivos.",
+  "raw_count": 553
 }
