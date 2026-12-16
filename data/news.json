@@ -1,58 +1,58 @@
 {
   "ok": true,
-  "generated_at": "2026-12-16T05:17:15.985620+00:00",
+  "generated_at": "2026-12-16T20:28:01.755151+00:00",
   "source": "Google News RSS (gratis)",
-  "news_pulse": -8.5,
+  "news_pulse": -34.1,
   "label": "bajista",
   "drivers": [
     {
-      "category": "Mercado risk-off",
-      "score": -24.03,
+      "category": "Fed hawkish",
+      "score": -26.45,
       "direction": "bajista",
-      "why": "Tono de mercado negativo (risk-off)",
-      "n": 19
-    },
-    {
-      "category": "Acuerdo comercial",
-      "score": 21.36,
-      "direction": "alcista",
-      "why": "Distension comercial favorece a las tecnologicas",
-      "n": 19
-    },
-    {
-      "category": "Geopolitica/escalada",
-      "score": -21.22,
-      "direction": "bajista",
-      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "n": 12
+      "why": "Sesgo hawkish presiona valoraciones tech del US100",
+      "n": 15
     },
     {
       "category": "Petroleo a la baja",
-      "score": 19.02,
+      "score": 18.02,
       "direction": "alcista",
       "why": "Petroleo a la baja alivia presion inflacionaria -> apoyo al US100",
-      "n": 13
+      "n": 14
     },
     {
-      "category": "Fed hawkish",
-      "score": -17.54,
+      "category": "Geopolitica/escalada",
+      "score": -14.35,
       "direction": "bajista",
-      "why": "Sesgo hawkish presiona valoraciones tech del US100",
-      "n": 11
+      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "n": 6
     },
     {
-      "category": "Desescalada / acuerdo",
-      "score": 12.31,
-      "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "n": 7
+      "category": "Petroleo al alza",
+      "score": -13.97,
+      "direction": "bajista",
+      "why": "Petroleo al alza alimenta inflacion y frena al Nasdaq",
+      "n": 8
+    },
+    {
+      "category": "Mercado risk-off",
+      "score": -11.29,
+      "direction": "bajista",
+      "why": "Tono de mercado negativo (risk-off)",
+      "n": 10
+    },
+    {
+      "category": "Recesion / debilidad",
+      "score": -8.34,
+      "direction": "bajista",
+      "why": "Temor de recesion pesa sobre las acciones",
+      "n": 5
     }
   ],
   "headlines": [
     {
-      "title": "Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes - Fox News",
-      "source": "Fox News",
-      "when": "2026-12-16T01:58:26+00:00",
+      "title": "Iran’s Revolutionary Guard Is a System — Not a Strongman - United Against Nuclear Iran | UANI",
+      "source": "United Against Nuclear Iran | UANI",
+      "when": "2026-12-16T17:09:55+00:00",
       "hours_ago": 3.3,
       "category": "Geopolitica/escalada",
       "direction": "bajista",
@@ -60,49 +60,69 @@
       "score": -2.83
     },
     {
-      "title": "Qatari LNG Tanker Damaged as Fresh Attacks Hit Hormuz Shipping - gCaptain",
-      "source": "gCaptain",
-      "when": "2026-12-15T17:03:09+00:00",
-      "hours_ago": 12.2,
-      "category": "Ormuz cerrado/amenazado",
-      "direction": "bajista",
-      "why": "Disrupcion en Ormuz dispara el petroleo -> inflacion y risk-off",
-      "score": -2.79
-    },
-    {
-      "title": "Trump claims US 'essentially won the war' in Iran, vows it will 'never' have nuclear weapon - Anadolu Ajansı",
+      "title": "EU commissioner reaffirms support for Lebanon, urges peaceful resolution of disputes - Anadolu Ajansı",
       "source": "Anadolu Ajansı",
-      "when": "2026-12-15T23:46:43+00:00",
-      "hours_ago": 5.5,
-      "category": "Geopolitica/escalada",
-      "direction": "bajista",
-      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.72
-    },
-    {
-      "title": "General Atomics reopens Reaper drone production following Iran war losses - Washington Examiner",
-      "source": "Washington Examiner",
-      "when": "2026-12-15T21:56:19+00:00",
-      "hours_ago": 7.3,
+      "when": "2026-12-16T13:05:11+00:00",
+      "hours_ago": 7.4,
       "category": "Desescalada / acuerdo",
       "direction": "alcista",
       "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
       "score": 2.63
     },
     {
-      "title": "Prediction: 2 Nuclear Stocks That Will Be Worth More Than Oklo 5 Years From Now - Nasdaq",
-      "source": "Nasdaq",
-      "when": "2026-12-15T20:05:00+00:00",
-      "hours_ago": 9.2,
+      "title": "Iran says it has begun to break the US naval blockade: What are its options? - Al Jazeera",
+      "source": "Al Jazeera",
+      "when": "2026-12-16T12:39:13+00:00",
+      "hours_ago": 7.8,
       "category": "Geopolitica/escalada",
       "direction": "bajista",
       "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.54
+      "score": -2.61
     },
     {
-      "title": "U.S. stock futures fall as rate hike fears, tech losses batter Wall St - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-16T01:45:00+00:00",
+      "title": "Iran to withhold details of US blockade-breaking operation: official - The New Region",
+      "source": "The New Region",
+      "when": "2026-12-16T11:47:42+00:00",
+      "hours_ago": 8.7,
+      "category": "Geopolitica/escalada",
+      "direction": "bajista",
+      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "score": -2.57
+    },
+    {
+      "title": "Goldman Sachs now sees a 1-in-5 chance of US recession. Here's what that number really means for jobs, sav - The Economic Times",
+      "source": "The Economic Times",
+      "when": "2026-12-16T19:14:48+00:00",
+      "hours_ago": 1.2,
+      "category": "Recesion / debilidad",
+      "direction": "bajista",
+      "why": "Temor de recesion pesa sobre las acciones",
+      "score": -2.45
+    },
+    {
+      "title": "Poll shows low approval for Trump and Fed’s rate hike - Ticker News",
+      "source": "Ticker News",
+      "when": "2026-12-16T18:43:58+00:00",
+      "hours_ago": 1.7,
+      "category": "Fed hawkish",
+      "direction": "bajista",
+      "why": "Sesgo hawkish presiona valoraciones tech del US100",
+      "score": -2.43
+    },
+    {
+      "title": "The most reliable Recession alarm is silent right now. What the 'Sahm Rule' is and the number that would m - The Economic Times",
+      "source": "The Economic Times",
+      "when": "2026-12-16T18:30:47+00:00",
+      "hours_ago": 2.0,
+      "category": "Recesion / debilidad",
+      "direction": "bajista",
+      "why": "Temor de recesion pesa sobre las acciones",
+      "score": -2.42
+    },
+    {
+      "title": "US PCE nowcast – Broad inflation pressures strengthen case for January rate hike - Oxford Economics",
+      "source": "Oxford Economics",
+      "when": "2026-12-16T16:58:17+00:00",
       "hours_ago": 3.5,
       "category": "Fed hawkish",
       "direction": "bajista",
@@ -110,66 +130,46 @@
       "score": -2.35
     },
     {
-      "title": "Trump And Xi Set For Talks As Trade Truce Nears Expiry - Arise News",
-      "source": "Arise News",
-      "when": "2026-12-15T11:17:29+00:00",
-      "hours_ago": 18.0,
-      "category": "Desescalada / acuerdo",
-      "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.1
-    },
-    {
-      "title": "Is the US heading for a recession? Goldman raises its odds to 20% but does not expect one - Nacionale",
-      "source": "Nacionale",
-      "when": "2026-12-15T19:31:20+00:00",
-      "hours_ago": 9.8,
-      "category": "Recesion / debilidad",
-      "direction": "bajista",
-      "why": "Temor de recesion pesa sobre las acciones",
-      "score": -2.09
-    },
-    {
-      "title": "Trump Say Fed Should 'Wise Up' and Lower Rates - Yahoo Finance",
+      "title": "Dollar scales new highs on hawkish Fed projections, fresh US data - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-12-15T22:35:51+00:00",
-      "hours_ago": 6.7,
-      "category": "Fed dovish/pausa",
-      "direction": "alcista",
-      "why": "Sesgo dovish/pausa de la Fed favorece a las tecnologicas/US100",
-      "score": 2.04
-    },
-    {
-      "title": "Trump says economy would be better if Fed cut rates - Breakingthenews.net",
-      "source": "Breakingthenews.net",
-      "when": "2026-12-15T22:25:00+00:00",
-      "hours_ago": 6.9,
-      "category": "Fed dovish/pausa",
-      "direction": "alcista",
-      "why": "Sesgo dovish/pausa de la Fed favorece a las tecnologicas/US100",
-      "score": 2.04
-    },
-    {
-      "title": "UK Hits Russia With New Sanctions Over Energy Cyberattack - Crude Oil Prices Today | OilPrice.com",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "when": "2026-12-15T17:00:00+00:00",
-      "hours_ago": 12.3,
-      "category": "Diplomacia rota",
-      "direction": "bajista",
-      "why": "Ruptura de negociaciones aumenta la incertidumbre",
-      "score": -1.99
-    },
-    {
-      "title": "US wholesale inflation falls in November, but could rising core prices force another Fed rate hike in Janu - The Economic Times",
-      "source": "The Economic Times",
-      "when": "2026-12-15T15:58:45+00:00",
-      "hours_ago": 13.3,
+      "when": "2026-12-16T15:54:22+00:00",
+      "hours_ago": 4.6,
       "category": "Fed hawkish",
       "direction": "bajista",
       "why": "Sesgo hawkish presiona valoraciones tech del US100",
-      "score": -1.95
+      "score": -2.31
+    },
+    {
+      "title": "Guest editorial: ‘No easy battle’ — Blockade wreaks havoc on Iran - Seymour Tribune",
+      "source": "Seymour Tribune",
+      "when": "2026-12-16T06:14:00+00:00",
+      "hours_ago": 14.2,
+      "category": "Geopolitica/escalada",
+      "direction": "bajista",
+      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "score": -2.29
+    },
+    {
+      "title": "Wall St brokerages expect Fed to raise rates in 2027 as inflation persists - Bilyonaryo Business",
+      "source": "Bilyonaryo Business",
+      "when": "2026-12-16T12:56:15+00:00",
+      "hours_ago": 7.5,
+      "category": "Fed hawkish",
+      "direction": "bajista",
+      "why": "Sesgo hawkish presiona valoraciones tech del US100",
+      "score": -2.19
+    },
+    {
+      "title": "Higher Interest Rates Would Tighten Financial Conditions. The Economy Can Handle It. - Barron's",
+      "source": "Barron's",
+      "when": "2026-12-16T10:45:00+00:00",
+      "hours_ago": 9.7,
+      "category": "Fed hawkish",
+      "direction": "bajista",
+      "why": "Sesgo hawkish presiona valoraciones tech del US100",
+      "score": -2.1
     }
   ],
-  "conclusion": "El contexto de noticias inclina al US100 en sentido bajista (pulso -9/100). Presion bajista por: Mercado risk-off (Tono de mercado negativo (risk-off)); Geopolitica/escalada (Escalada geopolitica = risk-off, salida de activos de riesgo); Fed hawkish (Sesgo hawkish presiona valoraciones tech del US100). Apoyo alcista por: Acuerdo comercial (Distension comercial favorece a las tecnologicas); Petroleo a la baja (Petroleo a la baja alivia presion inflacionaria -> apoyo al US100); Desescalada / acuerdo (Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo). Recuerda: los titulares geopoliticos pueden revertir el sesgo tecnico en minutos; ajusta riesgo ante eventos vivos.",
-  "raw_count": 553
+  "conclusion": "El contexto de noticias inclina al US100 en sentido bajista (pulso -34/100). Presion bajista por: Fed hawkish (Sesgo hawkish presiona valoraciones tech del US100); Geopolitica/escalada (Escalada geopolitica = risk-off, salida de activos de riesgo); Petroleo al alza (Petroleo al alza alimenta inflacion y frena al Nasdaq). Apoyo alcista por: Petroleo a la baja (Petroleo a la baja alivia presion inflacionaria -> apoyo al US100); Mercado risk-on (Tono de mercado positivo (risk-on)); Fed dovish/pausa (Sesgo dovish/pausa de la Fed favorece a las tecnologicas/US100). Recuerda: los titulares geopoliticos pueden revertir el sesgo tecnico en minutos; ajusta riesgo ante eventos vivos.",
+  "raw_count": 432
 }
