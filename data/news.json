@@ -1,88 +1,88 @@
 {
   "ok": true,
-  "generated_at": "2026-12-17T17:22:04.641544+00:00",
+  "generated_at": "2026-12-17T21:22:56.105686+00:00",
   "source": "Google News RSS (gratis)",
-  "news_pulse": -47.6,
+  "news_pulse": -49.5,
   "label": "bajista",
   "drivers": [
     {
       "category": "Petroleo al alza",
-      "score": -25.48,
+      "score": -26.12,
       "direction": "bajista",
       "why": "Petroleo al alza alimenta inflacion y frena al Nasdaq",
-      "n": 16
-    },
-    {
-      "category": "Fed hawkish",
-      "score": -22.82,
-      "direction": "bajista",
-      "why": "Sesgo hawkish presiona valoraciones tech del US100",
-      "n": 15
+      "n": 17
     },
     {
       "category": "Geopolitica/escalada",
-      "score": -19.54,
+      "score": -23.43,
       "direction": "bajista",
       "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "n": 8
+      "n": 9
+    },
+    {
+      "category": "Fed hawkish",
+      "score": -20.4,
+      "direction": "bajista",
+      "why": "Sesgo hawkish presiona valoraciones tech del US100",
+      "n": 14
     },
     {
       "category": "Recesion / debilidad",
-      "score": -12.74,
+      "score": -13.97,
       "direction": "bajista",
       "why": "Temor de recesion pesa sobre las acciones",
       "n": 9
     },
     {
+      "category": "Mercado risk-on",
+      "score": 13.31,
+      "direction": "alcista",
+      "why": "Tono de mercado positivo (risk-on)",
+      "n": 11
+    },
+    {
       "category": "Desescalada / acuerdo",
-      "score": 10.05,
+      "score": 10.77,
       "direction": "alcista",
       "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
       "n": 5
-    },
-    {
-      "category": "Mercado risk-on",
-      "score": 7.39,
-      "direction": "alcista",
-      "why": "Tono de mercado positivo (risk-on)",
-      "n": 7
     }
   ],
   "headlines": [
     {
-      "title": "Crude oil rebounds amid supply disruption concerns as Iran intensifies attacks in the Strait of Hormuz - investingLive",
-      "source": "investingLive",
-      "when": "2026-12-17T10:18:31+00:00",
-      "hours_ago": 7.1,
+      "title": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Soars As Iran Attacks Another Vessel In Hormuz - FXEmpire",
+      "source": "FXEmpire",
+      "when": "2026-12-17T19:48:13+00:00",
+      "hours_ago": 1.6,
       "category": "Ormuz cerrado/amenazado",
       "direction": "bajista",
       "why": "Disrupcion en Ormuz dispara el petroleo -> inflacion y risk-off",
-      "score": -3.09
+      "score": -3.41
     },
     {
-      "title": "The Nuclear Startup Betting Lasers Can Make Uranium Enrichment Cheaper - Crude Oil Prices Today | OilPrice.com",
+      "title": "Oil Price Forecast — WTI ($79.85) $82.30 and Brent ($87.75) $92 Upside Targets on Hormuz Tanker Attacks - TradingNEWS",
+      "source": "TradingNEWS",
+      "when": "2026-12-17T17:43:40+00:00",
+      "hours_ago": 3.7,
+      "category": "Ormuz cerrado/amenazado",
+      "direction": "bajista",
+      "why": "Disrupcion en Ormuz dispara el petroleo -> inflacion y risk-off",
+      "score": -3.29
+    },
+    {
+      "title": "France's 84 Billion Nuclear Bet Comes With a Catch - Crude Oil Prices Today | OilPrice.com",
       "source": "Crude Oil Prices Today | OilPrice.com",
-      "when": "2026-12-17T17:00:00+00:00",
-      "hours_ago": 0.4,
+      "when": "2026-12-17T20:00:00+00:00",
+      "hours_ago": 1.4,
       "category": "Geopolitica/escalada",
       "direction": "bajista",
       "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.98
+      "score": -2.93
     },
     {
-      "title": "China-U.S. to Keep Working to Extend Trade Truce - Crude Oil Prices Today | OilPrice.com",
+      "title": "U.S. Nuclear Technology Gains Ground in Central Asia - Crude Oil Prices Today | OilPrice.com",
       "source": "Crude Oil Prices Today | OilPrice.com",
-      "when": "2026-12-17T15:30:00+00:00",
-      "hours_ago": 1.9,
-      "category": "Desescalada / acuerdo",
-      "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.91
-    },
-    {
-      "title": "Deadly Russian Missile Strikes Overshadow Record Ukraine Prisoner Exchange - Crude Oil Prices Today | OilPrice.com",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "when": "2026-12-17T15:00:00+00:00",
+      "when": "2026-12-17T19:00:00+00:00",
       "hours_ago": 2.4,
       "category": "Geopolitica/escalada",
       "direction": "bajista",
@@ -90,86 +90,86 @@
       "score": -2.88
     },
     {
-      "title": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm - Reuters",
-      "source": "Reuters",
-      "when": "2026-12-17T10:36:10+00:00",
-      "hours_ago": 6.8,
+      "title": "America's AI Ambitions Depend on Winning the Nuclear Energy Race - Crude Oil Prices Today | OilPrice.com",
+      "source": "Crude Oil Prices Today | OilPrice.com",
+      "when": "2026-12-17T18:00:00+00:00",
+      "hours_ago": 3.4,
       "category": "Geopolitica/escalada",
       "direction": "bajista",
       "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.66
+      "score": -2.83
+    },
+    {
+      "title": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm - Reuters",
+      "source": "Reuters",
+      "when": "2026-12-17T17:25:18+00:00",
+      "hours_ago": 4.0,
+      "category": "Geopolitica/escalada",
+      "direction": "bajista",
+      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "score": -2.8
+    },
+    {
+      "title": "The Nuclear Startup Betting Lasers Can Make Uranium Enrichment Cheaper - Crude Oil Prices Today | OilPrice.com",
+      "source": "Crude Oil Prices Today | OilPrice.com",
+      "when": "2026-12-17T17:00:00+00:00",
+      "hours_ago": 4.4,
+      "category": "Geopolitica/escalada",
+      "direction": "bajista",
+      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "score": -2.78
+    },
+    {
+      "title": "China-U.S. to Keep Working to Extend Trade Truce - Crude Oil Prices Today | OilPrice.com",
+      "source": "Crude Oil Prices Today | OilPrice.com",
+      "when": "2026-12-17T15:30:00+00:00",
+      "hours_ago": 5.9,
+      "category": "Desescalada / acuerdo",
+      "direction": "alcista",
+      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
+      "score": 2.71
+    },
+    {
+      "title": "Deadly Russian Missile Strikes Overshadow Record Ukraine Prisoner Exchange - Crude Oil Prices Today | OilPrice.com",
+      "source": "Crude Oil Prices Today | OilPrice.com",
+      "when": "2026-12-17T15:00:00+00:00",
+      "hours_ago": 6.4,
+      "category": "Geopolitica/escalada",
+      "direction": "bajista",
+      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "score": -2.68
+    },
+    {
+      "title": "Trump Says He Is Willing to Supply \"Non-Elite Chips\" to China - Did That Secure a Trade Truce Extension? - 국민일보",
+      "source": "국민일보",
+      "when": "2026-12-17T09:58:06+00:00",
+      "hours_ago": 11.4,
+      "category": "Desescalada / acuerdo",
+      "direction": "alcista",
+      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
+      "score": 2.43
     },
     {
       "title": "Traders Place $430 Million Bet on Lower Oil Price Before Trump Ceasefire Extension - EnergyNow.com",
       "source": "EnergyNow.com",
       "when": "2026-12-17T09:38:52+00:00",
-      "hours_ago": 7.7,
+      "hours_ago": 11.7,
       "category": "Desescalada / acuerdo",
       "direction": "alcista",
       "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.61
+      "score": 2.41
     },
     {
-      "title": "Iran’s Nuclear Dilemma - Middle East Council on Global Affairs",
-      "source": "Middle East Council on Global Affairs",
-      "when": "2026-12-17T09:16:01+00:00",
-      "hours_ago": 8.1,
-      "category": "Geopolitica/escalada",
+      "title": "Argentina enters recession: data that puts Javier Milei’s economic plan to the test despite the fall in inflation - Demócrata",
+      "source": "Demócrata",
+      "when": "2026-12-17T19:02:16+00:00",
+      "hours_ago": 2.3,
+      "category": "Recesion / debilidad",
       "direction": "bajista",
-      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.59
-    },
-    {
-      "title": "Trump: China’s Xi Wants Iran War to End, No Nuclear Arms... - Jordan News",
-      "source": "Jordan News",
-      "when": "2026-12-17T05:51:17+00:00",
-      "hours_ago": 11.5,
-      "category": "Geopolitica/escalada",
-      "direction": "bajista",
-      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.42
-    },
-    {
-      "title": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - The Business Standard",
-      "source": "The Business Standard",
-      "when": "2026-12-17T05:00:08+00:00",
-      "hours_ago": 12.4,
-      "category": "Desescalada / acuerdo",
-      "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.38
-    },
-    {
-      "title": "Crude oil price today: Tanker attack reports lift futures - BusinessLine",
-      "source": "BusinessLine",
-      "when": "2026-12-17T04:12:07+00:00",
-      "hours_ago": 13.2,
-      "category": "Geopolitica/escalada",
-      "direction": "bajista",
-      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.34
-    },
-    {
-      "title": "ECB Hikes Rates. Why the BOE Held Them Steady in a Surprise Break with the Fed. - Barron's",
-      "source": "Barron's",
-      "when": "2026-12-17T13:16:00+00:00",
-      "hours_ago": 4.1,
-      "category": "Fed hawkish",
-      "direction": "bajista",
-      "why": "Sesgo hawkish presiona valoraciones tech del US100",
-      "score": -2.33
-    },
-    {
-      "title": "Fed’s Hammack: Fed to raise rates ‘a few more times’ in 2027 - Crypto Briefing",
-      "source": "Crypto Briefing",
-      "when": "2026-12-17T12:37:05+00:00",
-      "hours_ago": 4.7,
-      "category": "Fed hawkish",
-      "direction": "bajista",
-      "why": "Sesgo hawkish presiona valoraciones tech del US100",
-      "score": -2.3
+      "why": "Temor de recesion pesa sobre las acciones",
+      "score": -2.4
     }
   ],
-  "conclusion": "El contexto de noticias inclina al US100 en sentido bajista (pulso -48/100). Presion bajista por: Petroleo al alza (Petroleo al alza alimenta inflacion y frena al Nasdaq); Fed hawkish (Sesgo hawkish presiona valoraciones tech del US100); Geopolitica/escalada (Escalada geopolitica = risk-off, salida de activos de riesgo). Apoyo alcista por: Desescalada / acuerdo (Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo); Mercado risk-on (Tono de mercado positivo (risk-on)); Fed dovish/pausa (Sesgo dovish/pausa de la Fed favorece a las tecnologicas/US100). Recuerda: los titulares geopoliticos pueden revertir el sesgo tecnico en minutos; ajusta riesgo ante eventos vivos.",
-  "raw_count": 552
+  "conclusion": "El contexto de noticias inclina al US100 en sentido bajista (pulso -50/100). Presion bajista por: Petroleo al alza (Petroleo al alza alimenta inflacion y frena al Nasdaq); Geopolitica/escalada (Escalada geopolitica = risk-off, salida de activos de riesgo); Fed hawkish (Sesgo hawkish presiona valoraciones tech del US100). Apoyo alcista por: Mercado risk-on (Tono de mercado positivo (risk-on)); Desescalada / acuerdo (Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo); Fed dovish/pausa (Sesgo dovish/pausa de la Fed favorece a las tecnologicas/US100). Recuerda: los titulares geopoliticos pueden revertir el sesgo tecnico en minutos; ajusta riesgo ante eventos vivos.",
+  "raw_count": 548
 }
