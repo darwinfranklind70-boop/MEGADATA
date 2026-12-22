@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "generated_at": "2026-12-19T01:28:31.031630+00:00",
+  "generated_at": "2026-12-22T03:25:19.874763+00:00",
   "period": {
-    "from": "2017-10-05",
-    "to": "2026-12-18",
+    "from": "2017-10-10",
+    "to": "2026-12-21",
     "years": 9.2
   },
   "grid": {
@@ -214,9 +214,9 @@
     "threshold": 60,
     "hold_days": 5
   },
-  "base_rate_5d": 0.367,
-  "base_rate_20d": 1.464,
+  "base_rate_5d": 0.37,
+  "base_rate_20d": 1.466,
   "rating": "long_only",
-  "verdict": "CONFIRMADO en el lado LARGO: comprar la caida en sesgo extremo bajista tiene ventaja clara. El lado CORTO NO bate al indice (tiende a subir): operar SOLO largos de reversion. LONG-the-dip: sesgo<= -50, 20d -> +4.05%/trade, 58.3% aciertos, PF 2.4, 12 trades (base del indice +1.46%) ADVERTENCIA: muestra pequeña (pocos eventos extremos en el periodo); efecto grande pero usar con gestion de riesgo, no como sistema de alta frecuencia.",
+  "verdict": "CONFIRMADO en el lado LARGO: comprar la caida en sesgo extremo bajista tiene ventaja clara. El lado CORTO NO bate al indice (tiende a subir): operar SOLO largos de reversion. LONG-the-dip: sesgo<= -50, 20d -> +4.05%/trade, 58.3% aciertos, PF 2.4, 12 trades (base del indice +1.47%) ADVERTENCIA: muestra pequeña (pocos eventos extremos en el periodo); efecto grande pero usar con gestion de riesgo, no como sistema de alta frecuencia.",
   "gamma_note": "La confluencia con gamma (entrar largo cerca del PUT WALL, corto cerca del CALL WALL) no se puede backtestear sin historico de opciones, pero se aplica EN VIVO como filtro de mayor conviccion en el detector de setups del dashboard."
 }
