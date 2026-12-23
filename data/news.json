@@ -1,175 +1,175 @@
 {
   "ok": true,
-  "generated_at": "2026-12-22T23:22:46.968893+00:00",
+  "generated_at": "2026-12-23T18:17:56.023627+00:00",
   "source": "Google News RSS (gratis)",
-  "news_pulse": -63.5,
+  "news_pulse": -56.9,
   "label": "bajista",
   "drivers": [
     {
-      "category": "Fed hawkish",
-      "score": -22.25,
-      "direction": "bajista",
-      "why": "Sesgo hawkish presiona valoraciones tech del US100",
-      "n": 13
-    },
-    {
       "category": "Aranceles / guerra comercial",
-      "score": -21.55,
+      "score": -68.96,
       "direction": "bajista",
       "why": "Aranceles/limites a chips danan a las tecnologicas del US100",
-      "n": 11
+      "n": 33
     },
     {
-      "category": "Petroleo al alza",
-      "score": -21.27,
+      "category": "Fed hawkish",
+      "score": -36.83,
       "direction": "bajista",
-      "why": "Petroleo al alza alimenta inflacion y frena al Nasdaq",
-      "n": 13
+      "why": "Sesgo hawkish presiona valoraciones tech del US100",
+      "n": 19
     },
     {
-      "category": "Mercado risk-off",
-      "score": -18.67,
-      "direction": "bajista",
-      "why": "Tono de mercado negativo (risk-off)",
-      "n": 13
-    },
-    {
-      "category": "Ormuz cerrado/amenazado",
-      "score": -13.62,
-      "direction": "bajista",
-      "why": "Disrupcion en Ormuz dispara el petroleo -> inflacion y risk-off",
-      "n": 5
+      "category": "Petroleo a la baja",
+      "score": 29.26,
+      "direction": "alcista",
+      "why": "Petroleo a la baja alivia presion inflacionaria -> apoyo al US100",
+      "n": 18
     },
     {
       "category": "Geopolitica/escalada",
-      "score": -12.83,
+      "score": -21.73,
       "direction": "bajista",
       "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "n": 5
+      "n": 10
+    },
+    {
+      "category": "Mercado risk-off",
+      "score": -9.57,
+      "direction": "bajista",
+      "why": "Tono de mercado negativo (risk-off)",
+      "n": 9
+    },
+    {
+      "category": "Inflacion caliente",
+      "score": -8.81,
+      "direction": "bajista",
+      "why": "Inflacion alta -> Fed mas dura -> presion al US100",
+      "n": 4
     }
   ],
   "headlines": [
     {
-      "title": "Houthis Strike Saudi Oil Facilities; Crude Jumps Over 3% as Strait of Hormuz Tensions Mount - BigGo Finance",
-      "source": "BigGo Finance",
-      "when": "2026-12-22T21:35:00+00:00",
-      "hours_ago": 1.8,
-      "category": "Ormuz cerrado/amenazado",
-      "direction": "bajista",
-      "why": "Disrupcion en Ormuz dispara el petroleo -> inflacion y risk-off",
-      "score": -5.34
-    },
-    {
-      "title": "American Nuclear Giant Eyes 680 MW Power Plant in Uzbekistan - Crude Oil Prices Today | OilPrice.com",
+      "title": "Suspected Russian Drone Attack Puts Serbia's Ties With Moscow at Risk - Crude Oil Prices Today | OilPrice.com",
       "source": "Crude Oil Prices Today | OilPrice.com",
-      "when": "2026-12-22T19:00:00+00:00",
-      "hours_ago": 4.4,
+      "when": "2026-12-23T15:00:00+00:00",
+      "hours_ago": 3.3,
       "category": "Geopolitica/escalada",
       "direction": "bajista",
       "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.78
+      "score": -2.84
     },
     {
-      "title": "US Chip Export Limits Pose a Threat to China Trade Truce - Asia Financial",
-      "source": "Asia Financial",
-      "when": "2026-12-22T17:56:31+00:00",
-      "hours_ago": 5.4,
-      "category": "Desescalada / acuerdo",
-      "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.73
-    },
-    {
-      "title": "Oman, Pakistan reaffirm efforts for peaceful resolution to Iran conflict, Hormuz crisis - A News",
-      "source": "A News",
-      "when": "2026-12-22T17:48:36+00:00",
-      "hours_ago": 5.6,
-      "category": "Desescalada / acuerdo",
-      "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.72
-    },
-    {
-      "title": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz - Crude Oil Prices Today | OilPrice.com",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "when": "2026-12-22T09:45:00+00:00",
-      "hours_ago": 13.6,
-      "category": "Ormuz cerrado/amenazado",
-      "direction": "bajista",
-      "why": "Disrupcion en Ormuz dispara el petroleo -> inflacion y risk-off",
-      "score": -2.7
-    },
-    {
-      "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know? - Al Jazeera",
-      "source": "Al Jazeera",
-      "when": "2026-12-22T16:38:00+00:00",
-      "hours_ago": 6.7,
+      "title": "Oil Prices Fall More Than 2% as Trump Eases Iran Attack Concerns and U.S. Crude Inventories Rise - EnergyNow.com",
+      "source": "EnergyNow.com",
+      "when": "2026-12-23T11:32:00+00:00",
+      "hours_ago": 6.8,
       "category": "Geopolitica/escalada",
       "direction": "bajista",
       "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.66
+      "score": -2.84
     },
     {
-      "title": "Iraq attack today: Iran blames USA for rare drone strike in Dhi Qar that killed 3 Iranians and an Iraqi amid ongoing war - ABC7 Los Angeles",
-      "source": "ABC7 Los Angeles",
-      "when": "2026-12-22T16:16:39+00:00",
-      "hours_ago": 7.1,
+      "title": "Iran's Oil Blockade Could Reignite the War, DBS Warns - Crude Oil Prices Today | OilPrice.com",
+      "source": "Crude Oil Prices Today | OilPrice.com",
+      "when": "2026-12-23T14:00:00+00:00",
+      "hours_ago": 4.3,
+      "category": "Geopolitica/escalada",
+      "direction": "bajista",
+      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "score": -2.79
+    },
+    {
+      "title": "Nasdaq Futures Fall 0.65% After Wall Street Tech Selloff; Nvidia and AMD Shares Slide on US Chip Export Bill - Kotak Neo",
+      "source": "Kotak Neo",
+      "when": "2026-12-23T06:09:36+00:00",
+      "hours_ago": 12.1,
+      "category": "Tech debil",
+      "direction": "bajista",
+      "why": "Debilidad tech pesa directamente sobre el US100",
+      "score": -2.79
+    },
+    {
+      "title": "U.S. oil prices down 3% as crude stocks rise, Trump says no Iran attack plan - CNBC",
+      "source": "CNBC",
+      "when": "2026-12-23T04:46:00+00:00",
+      "hours_ago": 13.5,
+      "category": "Geopolitica/escalada",
+      "direction": "bajista",
+      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "score": -2.71
+    },
+    {
+      "title": "🎥Iran war: US disables another vessel trying to breach blockade - JC Post",
+      "source": "JC Post",
+      "when": "2026-12-23T11:00:12+00:00",
+      "hours_ago": 7.3,
       "category": "Geopolitica/escalada",
       "direction": "bajista",
       "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
       "score": -2.64
     },
     {
-      "title": "Oil Price Forecast: Prices Steady as Hormuz Attacks Fuel Supply Fears - FXEmpire",
-      "source": "FXEmpire",
-      "when": "2026-12-22T06:32:26+00:00",
-      "hours_ago": 16.8,
-      "category": "Ormuz cerrado/amenazado",
-      "direction": "bajista",
-      "why": "Disrupcion en Ormuz dispara el petroleo -> inflacion y risk-off",
-      "score": -2.52
-    },
-    {
-      "title": "The Fed's Dec. 9 rate hike changes what you pay and earn on money - qz.com",
-      "source": "qz.com",
-      "when": "2026-12-22T21:25:03+00:00",
-      "hours_ago": 2.0,
-      "category": "Fed hawkish",
-      "direction": "bajista",
-      "why": "Sesgo hawkish presiona valoraciones tech del US100",
-      "score": -2.42
-    },
-    {
-      "title": "Inflation Is Expected to Cool, but Another Fed Rate Hike Looks Likely - Barron's",
-      "source": "Barron's",
-      "when": "2026-12-22T21:10:00+00:00",
-      "hours_ago": 2.2,
-      "category": "Fed hawkish",
-      "direction": "bajista",
-      "why": "Sesgo hawkish presiona valoraciones tech del US100",
-      "score": -2.41
-    },
-    {
-      "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site - Al Jazeera",
-      "source": "Al Jazeera",
-      "when": "2026-12-22T11:21:02+00:00",
-      "hours_ago": 12.0,
+      "title": "US Disables Merchant Ship Trying to Run Iran Blockade in Gulf of Oman - The Defense Post",
+      "source": "The Defense Post",
+      "when": "2026-12-23T10:15:13+00:00",
+      "hours_ago": 8.0,
       "category": "Geopolitica/escalada",
       "direction": "bajista",
       "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.4
+      "score": -2.6
     },
     {
-      "title": "Will the Fed raise rates in 2027? Its own forecast shows two more hikes, and most big banks agree - Nacionale",
-      "source": "Nacionale",
-      "when": "2026-12-22T20:50:01+00:00",
-      "hours_ago": 2.5,
+      "title": "China weighs rare-earth export ban over US AI chip bill, Reuters reports - Superpower Daily",
+      "source": "Superpower Daily",
+      "when": "2026-12-23T18:04:18+00:00",
+      "hours_ago": 0.2,
+      "category": "Aranceles / guerra comercial",
+      "direction": "bajista",
+      "why": "Aranceles/limites a chips danan a las tecnologicas del US100",
+      "score": -2.49
+    },
+    {
+      "title": "China Eyes Rare Earth Export Ban as US Tightens AI Chip Curbs - Times Now",
+      "source": "Times Now",
+      "when": "2026-12-23T17:42:07+00:00",
+      "hours_ago": 0.6,
+      "category": "Aranceles / guerra comercial",
+      "direction": "bajista",
+      "why": "Aranceles/limites a chips danan a las tecnologicas del US100",
+      "score": -2.48
+    },
+    {
+      "title": "The Fed Is Poised for Its First January Rate Hike in 21 Years - Barron's",
+      "source": "Barron's",
+      "when": "2026-12-23T17:41:00+00:00",
+      "hours_ago": 0.6,
       "category": "Fed hawkish",
       "direction": "bajista",
       "why": "Sesgo hawkish presiona valoraciones tech del US100",
-      "score": -2.39
+      "score": -2.47
+    },
+    {
+      "title": "Congress Targets China's Access To AI Chips. Beijing Could Hit Back With An Outright Rare Earth Export Ban. - International Business Times",
+      "source": "International Business Times",
+      "when": "2026-12-23T17:28:22+00:00",
+      "hours_ago": 0.8,
+      "category": "Aranceles / guerra comercial",
+      "direction": "bajista",
+      "why": "Aranceles/limites a chips danan a las tecnologicas del US100",
+      "score": -2.47
+    },
+    {
+      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war” - Ars Technica",
+      "source": "Ars Technica",
+      "when": "2026-12-23T17:22:03+00:00",
+      "hours_ago": 0.9,
+      "category": "Aranceles / guerra comercial",
+      "direction": "bajista",
+      "why": "Aranceles/limites a chips danan a las tecnologicas del US100",
+      "score": -2.46
     }
   ],
-  "conclusion": "El contexto de noticias inclina al US100 en sentido bajista (pulso -63/100). Presion bajista por: Fed hawkish (Sesgo hawkish presiona valoraciones tech del US100); Aranceles / guerra comercial (Aranceles/limites a chips danan a las tecnologicas del US100); Petroleo al alza (Petroleo al alza alimenta inflacion y frena al Nasdaq). Apoyo alcista por: Desescalada / acuerdo (Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo); Fed dovish/pausa (Sesgo dovish/pausa de la Fed favorece a las tecnologicas/US100); Mercado risk-on (Tono de mercado positivo (risk-on)). Recuerda: los titulares geopoliticos pueden revertir el sesgo tecnico en minutos; ajusta riesgo ante eventos vivos.",
-  "raw_count": 518
+  "conclusion": "El contexto de noticias inclina al US100 en sentido bajista (pulso -57/100). Presion bajista por: Aranceles / guerra comercial (Aranceles/limites a chips danan a las tecnologicas del US100); Fed hawkish (Sesgo hawkish presiona valoraciones tech del US100); Geopolitica/escalada (Escalada geopolitica = risk-off, salida de activos de riesgo). Apoyo alcista por: Petroleo a la baja (Petroleo a la baja alivia presion inflacionaria -> apoyo al US100); Mercado risk-on (Tono de mercado positivo (risk-on)); Fed dovish/pausa (Sesgo dovish/pausa de la Fed favorece a las tecnologicas/US100). Recuerda: los titulares geopoliticos pueden revertir el sesgo tecnico en minutos; ajusta riesgo ante eventos vivos.",
+  "raw_count": 576
 }
