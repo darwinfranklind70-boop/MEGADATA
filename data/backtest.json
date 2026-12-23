@@ -1,10 +1,10 @@
 {
   "ok": true,
-  "generated_at": "2026-12-22T03:25:19.236032+00:00",
+  "generated_at": "2026-12-23T02:40:54.595005+00:00",
   "period": {
-    "from": "2017-10-10",
+    "from": "2017-10-11",
     "to": "2026-12-21",
-    "trading_days": 2292,
+    "trading_days": 2291,
     "years": 9.1
   },
   "note": "Backtest del nucleo tecnico (5 de 7 factores; sin breadth/sectores). Pesos renormalizados.",
@@ -38,11 +38,11 @@
     },
     {
       "bucket": "Alcista (22..55)",
-      "n": 1188,
+      "n": 1187,
       "avg_fwd_1d": 0.064,
       "avg_fwd_5d": 0.364,
       "avg_fwd_10d": 0.688,
-      "avg_fwd_20d": 1.104,
+      "avg_fwd_20d": 1.102,
       "hit_rate_5d": 61.6
     },
     {
@@ -57,9 +57,9 @@
   ],
   "corr_bias_vs_fwd5d": -0.021,
   "strategy": {
-    "total_return_pct": 16.1,
-    "buyhold_return_pct": 312.8,
-    "annualized_pct": 1.7,
+    "total_return_pct": 15.9,
+    "buyhold_return_pct": 311.6,
+    "annualized_pct": 1.6,
     "sharpe": 0.23,
     "max_drawdown_pct": -15.2,
     "buyhold_max_drawdown_pct": -35.6,
