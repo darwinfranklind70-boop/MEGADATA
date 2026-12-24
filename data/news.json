@@ -1,175 +1,175 @@
 {
   "ok": true,
-  "generated_at": "2026-12-23T23:18:35.496242+00:00",
+  "generated_at": "2026-12-24T17:58:17.625503+00:00",
   "source": "Google News RSS (gratis)",
-  "news_pulse": -22.0,
-  "label": "bajista",
+  "news_pulse": 11.7,
+  "label": "alcista",
   "drivers": [
     {
-      "category": "Aranceles / guerra comercial",
-      "score": -68.07,
-      "direction": "bajista",
-      "why": "Aranceles/limites a chips danan a las tecnologicas del US100",
-      "n": 35
-    },
-    {
       "category": "Desescalada / acuerdo",
-      "score": 36.31,
+      "score": 124.1,
       "direction": "alcista",
       "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "n": 13
+      "n": 52
+    },
+    {
+      "category": "Aranceles / guerra comercial",
+      "score": -62.34,
+      "direction": "bajista",
+      "why": "Aranceles/limites a chips danan a las tecnologicas del US100",
+      "n": 44
     },
     {
       "category": "Fed hawkish",
-      "score": -30.1,
+      "score": -32.12,
       "direction": "bajista",
       "why": "Sesgo hawkish presiona valoraciones tech del US100",
-      "n": 17
+      "n": 18
     },
     {
       "category": "Petroleo a la baja",
-      "score": 27.9,
+      "score": 16.52,
       "direction": "alcista",
       "why": "Petroleo a la baja alivia presion inflacionaria -> apoyo al US100",
-      "n": 17
+      "n": 13
     },
     {
       "category": "Geopolitica/escalada",
-      "score": -15.63,
+      "score": -13.74,
       "direction": "bajista",
       "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "n": 7
+      "n": 8
     },
     {
-      "category": "Mercado risk-on",
-      "score": 11.48,
-      "direction": "alcista",
-      "why": "Tono de mercado positivo (risk-on)",
-      "n": 9
+      "category": "Inflacion caliente",
+      "score": -8.41,
+      "direction": "bajista",
+      "why": "Inflacion alta -> Fed mas dura -> presion al US100",
+      "n": 6
     }
   ],
   "headlines": [
     {
-      "title": "Wall Street rebounds as tech stocks rise and US-China trade truce extends - Chosunbiz",
-      "source": "Chosunbiz",
-      "when": "2026-12-23T22:31:00+00:00",
-      "hours_ago": 0.8,
+      "title": "Wall Street rises on Christmas Eve as the U.S. and China extend trade truce - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "when": "2026-12-24T14:44:14+00:00",
+      "hours_ago": 3.2,
       "category": "Desescalada / acuerdo",
       "direction": "alcista",
       "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 4.44
+      "score": 4.26
+    },
+    {
+      "title": "Stocks rise on US-China trade truce in thin pre-Christmas trade - Yahoo Finance UK",
+      "source": "Yahoo Finance UK",
+      "when": "2026-12-24T13:35:04+00:00",
+      "hours_ago": 4.4,
+      "category": "Desescalada / acuerdo",
+      "direction": "alcista",
+      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
+      "score": 4.17
+    },
+    {
+      "title": "Stocks Climb on Tech Strength and Easing US-China Trade Tensions - Nasdaq",
+      "source": "Nasdaq",
+      "when": "2026-12-24T17:46:00+00:00",
+      "hours_ago": 0.2,
+      "category": "Fed dovish/pausa",
+      "direction": "alcista",
+      "why": "Sesgo dovish/pausa de la Fed favorece a las tecnologicas/US100",
+      "score": 3.79
+    },
+    {
+      "title": "China weighs rare earth export ban as US pushes allies to tighten curbs on chip sales - The Times of India",
+      "source": "The Times of India",
+      "when": "2026-12-24T03:22:00+00:00",
+      "hours_ago": 14.6,
+      "category": "Fed hawkish",
+      "direction": "bajista",
+      "why": "Sesgo hawkish presiona valoraciones tech del US100",
+      "score": -3.78
+    },
+    {
+      "title": "Crude oil price today: Brent futures fall after Trump announces Russia-Ukraine Christmas ceasefire - BusinessLine",
+      "source": "BusinessLine",
+      "when": "2026-12-24T04:16:04+00:00",
+      "hours_ago": 13.7,
+      "category": "Desescalada / acuerdo",
+      "direction": "alcista",
+      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
+      "score": 3.7
+    },
+    {
+      "title": "Wall Street stocks rise as trade truce lifts sentiment in Christmas Eve trading - Investing.com",
+      "source": "Investing.com",
+      "when": "2026-12-24T01:16:27+00:00",
+      "hours_ago": 16.7,
+      "category": "Desescalada / acuerdo",
+      "direction": "alcista",
+      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
+      "score": 3.25
+    },
+    {
+      "title": "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended - Bloomberg.com",
+      "source": "Bloomberg.com",
+      "when": "2026-12-23T21:51:36+00:00",
+      "hours_ago": 20.1,
+      "category": "Desescalada / acuerdo",
+      "direction": "alcista",
+      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
+      "score": 2.99
     },
     {
       "title": "US and China extend their trade truce to July 10, 2027, and chip stocks jump - Startup Fortune",
       "source": "Startup Fortune",
       "when": "2026-12-23T21:42:55+00:00",
-      "hours_ago": 1.6,
-      "category": "Desescalada / acuerdo",
-      "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 4.38
-    },
-    {
-      "title": "European stocks rise as oil price slide lifts travel stocks - Investing.com",
-      "source": "Investing.com",
-      "when": "2026-12-23T19:12:09+00:00",
-      "hours_ago": 4.1,
-      "category": "Petroleo a la baja",
-      "direction": "alcista",
-      "why": "Petroleo a la baja alivia presion inflacionaria -> apoyo al US100",
-      "score": 3.07
-    },
-    {
-      "title": "Libya reopens crude oil pipeline after 53-day shutdown - Anadolu Ajansı",
-      "source": "Anadolu Ajansı",
-      "when": "2026-12-23T22:50:39+00:00",
-      "hours_ago": 0.5,
+      "hours_ago": 20.3,
       "category": "Desescalada / acuerdo",
       "direction": "alcista",
       "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
       "score": 2.98
     },
     {
-      "title": "Trump says U.S. and China agreed to trade truce 6-month extension - CBS News",
-      "source": "CBS News",
-      "when": "2026-12-23T22:02:39+00:00",
-      "hours_ago": 1.3,
+      "title": "US and China extend trade truce until July 2027 - Bol News",
+      "source": "Bol News",
+      "when": "2026-12-24T17:17:30+00:00",
+      "hours_ago": 0.7,
       "category": "Desescalada / acuerdo",
       "direction": "alcista",
       "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.94
+      "score": 2.97
     },
     {
-      "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-23T22:03:00+00:00",
-      "hours_ago": 1.3,
+      "title": "Super Micro Rises 1%, Dell Up 2% as U.S. and China Extend Trade Truce Six Months - TIKR.com",
+      "source": "TIKR.com",
+      "when": "2026-12-24T17:03:57+00:00",
+      "hours_ago": 0.9,
       "category": "Desescalada / acuerdo",
       "direction": "alcista",
       "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.94
+      "score": 2.95
     },
     {
-      "title": "US, China Extend Trade Truce by Six Months to July Next Year; Treasury Secretary and USTR Announce Jointly - BigGo Finance",
-      "source": "BigGo Finance",
-      "when": "2026-12-23T21:55:00+00:00",
-      "hours_ago": 1.4,
+      "title": "Stocks Supported by US-China Trade Truce Extension - Nasdaq",
+      "source": "Nasdaq",
+      "when": "2026-12-24T16:59:00+00:00",
+      "hours_ago": 1.0,
       "category": "Desescalada / acuerdo",
       "direction": "alcista",
       "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.93
+      "score": 2.95
     },
     {
-      "title": "U.S., China Stretch Trade Truce to July 10 as Trump Weighs AI Chip Export Bill - BigGo Finance",
-      "source": "BigGo Finance",
-      "when": "2026-12-23T21:35:00+00:00",
-      "hours_ago": 1.7,
+      "title": "Trump Faces Jan. 1 AI Chip Export Deadline After Nvidia Scandal as U.S. and China Extend Trade Truce - TipRanks",
+      "source": "TipRanks",
+      "when": "2026-12-24T15:22:14+00:00",
+      "hours_ago": 2.6,
       "category": "Desescalada / acuerdo",
       "direction": "alcista",
       "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.91
-    },
-    {
-      "title": "U.S. and China extend trade truce by 6 months in surprise announcement - NBC News",
-      "source": "NBC News",
-      "when": "2026-12-23T21:18:23+00:00",
-      "hours_ago": 2.0,
-      "category": "Desescalada / acuerdo",
-      "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.9
-    },
-    {
-      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill - CNBC",
-      "source": "CNBC",
-      "when": "2026-12-23T21:05:15+00:00",
-      "hours_ago": 2.2,
-      "category": "Desescalada / acuerdo",
-      "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.89
-    },
-    {
-      "title": "Russia Challenges Trump On Iran War, Says Hormuz Won’t Reopen Without ‘Root Cause’ Fix - The Times of India",
-      "source": "The Times of India",
-      "when": "2026-12-23T20:00:00+00:00",
-      "hours_ago": 3.3,
-      "category": "Desescalada / acuerdo",
-      "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.83
-    },
-    {
-      "title": "How the U.S. Blockade Has Crushed Iran’s Oil Exports - The New York Times",
-      "source": "The New York Times",
-      "when": "2026-12-23T17:22:47+00:00",
-      "hours_ago": 5.9,
-      "category": "Geopolitica/escalada",
-      "direction": "bajista",
-      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.7
+      "score": 2.87
     }
   ],
-  "conclusion": "El contexto de noticias inclina al US100 en sentido bajista (pulso -22/100). Presion bajista por: Aranceles / guerra comercial (Aranceles/limites a chips danan a las tecnologicas del US100); Fed hawkish (Sesgo hawkish presiona valoraciones tech del US100); Geopolitica/escalada (Escalada geopolitica = risk-off, salida de activos de riesgo). Apoyo alcista por: Desescalada / acuerdo (Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo); Petroleo a la baja (Petroleo a la baja alivia presion inflacionaria -> apoyo al US100); Mercado risk-on (Tono de mercado positivo (risk-on)). Recuerda: los titulares geopoliticos pueden revertir el sesgo tecnico en minutos; ajusta riesgo ante eventos vivos.",
-  "raw_count": 573
+  "conclusion": "El contexto de noticias inclina al US100 en sentido alcista (pulso +12/100). Presion bajista por: Aranceles / guerra comercial (Aranceles/limites a chips danan a las tecnologicas del US100); Fed hawkish (Sesgo hawkish presiona valoraciones tech del US100); Geopolitica/escalada (Escalada geopolitica = risk-off, salida de activos de riesgo). Apoyo alcista por: Desescalada / acuerdo (Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo); Petroleo a la baja (Petroleo a la baja alivia presion inflacionaria -> apoyo al US100); Mercado risk-on (Tono de mercado positivo (risk-on)). Recuerda: los titulares geopoliticos pueden revertir el sesgo tecnico en minutos; ajusta riesgo ante eventos vivos.",
+  "raw_count": 600
 }
