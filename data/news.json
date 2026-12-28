@@ -1,58 +1,88 @@
 {
   "ok": true,
-  "generated_at": "2026-12-25T22:27:14.075128+00:00",
+  "generated_at": "2026-12-28T21:44:05.958927+00:00",
   "source": "Google News RSS (gratis)",
-  "news_pulse": 8.6,
-  "label": "alcista",
+  "news_pulse": -53.4,
+  "label": "bajista",
   "drivers": [
     {
-      "category": "Desescalada / acuerdo",
-      "score": 53.56,
-      "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "n": 39
+      "category": "Geopolitica/escalada",
+      "score": -65.03,
+      "direction": "bajista",
+      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "n": 27
     },
     {
       "category": "Aranceles / guerra comercial",
-      "score": -21.46,
+      "score": -34.49,
       "direction": "bajista",
       "why": "Aranceles/limites a chips danan a las tecnologicas del US100",
-      "n": 18
+      "n": 17
     },
     {
-      "category": "Geopolitica/escalada",
-      "score": -16.94,
+      "category": "Mercado risk-off",
+      "score": -17.09,
       "direction": "bajista",
-      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "n": 8
-    },
-    {
-      "category": "Fed hawkish",
-      "score": -15.19,
-      "direction": "bajista",
-      "why": "Sesgo hawkish presiona valoraciones tech del US100",
-      "n": 14
-    },
-    {
-      "category": "Fed dovish/pausa",
-      "score": 8.37,
-      "direction": "alcista",
-      "why": "Sesgo dovish/pausa de la Fed favorece a las tecnologicas/US100",
-      "n": 5
+      "why": "Tono de mercado negativo (risk-off)",
+      "n": 13
     },
     {
       "category": "Petroleo a la baja",
-      "score": 8.3,
+      "score": 16.5,
       "direction": "alcista",
       "why": "Petroleo a la baja alivia presion inflacionaria -> apoyo al US100",
-      "n": 10
+      "n": 11
+    },
+    {
+      "category": "Fed dovish/pausa",
+      "score": 13.65,
+      "direction": "alcista",
+      "why": "Sesgo dovish/pausa de la Fed favorece a las tecnologicas/US100",
+      "n": 7
+    },
+    {
+      "category": "Fed hawkish",
+      "score": -13.54,
+      "direction": "bajista",
+      "why": "Sesgo hawkish presiona valoraciones tech del US100",
+      "n": 7
     }
   ],
   "headlines": [
     {
-      "title": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz - Al Jazeera",
-      "source": "Al Jazeera",
-      "when": "2026-12-25T21:22:30+00:00",
+      "title": "Stocks Fall After US Strikes Cuba, Moves On Chip Export Ban - WE News English",
+      "source": "WE News English",
+      "when": "2026-12-28T13:20:33+00:00",
+      "hours_ago": 8.4,
+      "category": "Aranceles / guerra comercial",
+      "direction": "bajista",
+      "why": "Aranceles/limites a chips danan a las tecnologicas del US100",
+      "score": -3.44
+    },
+    {
+      "title": "Wall Street ends lower as Cuba attack dampens risk appetite - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-28T21:25:43+00:00",
+      "hours_ago": 0.3,
+      "category": "Geopolitica/escalada",
+      "direction": "bajista",
+      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "score": -2.98
+    },
+    {
+      "title": "Nasdaq, S&P 500 end lower as Cuba attack dampens risk appetite - Reuters",
+      "source": "Reuters",
+      "when": "2026-12-28T21:01:49+00:00",
+      "hours_ago": 0.7,
+      "category": "Geopolitica/escalada",
+      "direction": "bajista",
+      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "score": -2.96
+    },
+    {
+      "title": "Martina Navratilova Reacts to Donald Trump’s Announcement of US Military Attack on Cuba - Yahoo Sports",
+      "source": "Yahoo Sports",
+      "when": "2026-12-28T20:38:58+00:00",
       "hours_ago": 1.1,
       "category": "Geopolitica/escalada",
       "direction": "bajista",
@@ -60,116 +90,86 @@
       "score": -2.95
     },
     {
-      "title": "Nasdaq 100 and S&P500: Tech Stocks Rise as China Trade Truce Eases Fears - FXEmpire",
-      "source": "FXEmpire",
-      "when": "2026-12-25T00:02:00+00:00",
-      "hours_ago": 22.4,
-      "category": "Desescalada / acuerdo",
-      "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.82
-    },
-    {
-      "title": "How is Iran exporting oil despite the US naval blockade? - Al Jazeera",
-      "source": "Al Jazeera",
-      "when": "2026-12-25T18:24:49+00:00",
-      "hours_ago": 4.0,
+      "title": "Bet 1,127 dollars on Polymarket 70 minutes before Trump announced the attack on Cuba - Demócrata",
+      "source": "Demócrata",
+      "when": "2026-12-28T20:09:50+00:00",
+      "hours_ago": 1.6,
       "category": "Geopolitica/escalada",
       "direction": "bajista",
       "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.8
+      "score": -2.92
     },
     {
-      "title": "The Literary Rebellion That Helped End Soviet Nuclear Testing - Crude Oil Prices Today | OilPrice.com",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "when": "2026-12-25T18:00:00+00:00",
-      "hours_ago": 4.5,
+      "title": "‘We were all lied to’: Trump’s Cuba strikes reopen MAGA wounds - Politico",
+      "source": "Politico",
+      "when": "2026-12-28T19:18:00+00:00",
+      "hours_ago": 2.4,
+      "category": "Desescalada / acuerdo",
+      "direction": "alcista",
+      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
+      "score": 2.88
+    },
+    {
+      "title": "US attack on Cuba pressures world stocks, lifts dollar - Reuters",
+      "source": "Reuters",
+      "when": "2026-12-28T18:35:06+00:00",
+      "hours_ago": 3.1,
+      "category": "Geopolitica/escalada",
+      "direction": "bajista",
+      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "score": -2.84
+    },
+    {
+      "title": "China eyes payback for US chip bill without breaking trade truce - Asia Times",
+      "source": "Asia Times",
+      "when": "2026-12-28T18:32:37+00:00",
+      "hours_ago": 3.2,
+      "category": "Desescalada / acuerdo",
+      "direction": "alcista",
+      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
+      "score": 2.84
+    },
+    {
+      "title": "Will US strike on Cuba affect fuel prices? How oil traded after attack - People Daily",
+      "source": "People Daily",
+      "when": "2026-12-28T17:18:35+00:00",
+      "hours_ago": 4.4,
       "category": "Geopolitica/escalada",
       "direction": "bajista",
       "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
       "score": -2.78
     },
     {
-      "title": "Frontline Still Violent, Deadly on First Day of Trump Ceasefire in Ukraine - Kyiv Post",
-      "source": "Kyiv Post",
-      "when": "2026-12-25T16:40:39+00:00",
-      "hours_ago": 5.8,
-      "category": "Desescalada / acuerdo",
-      "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.71
-    },
-    {
-      "title": "U.S.-China Trade Truce Shaken by Semiconductor Bill - 조선일보",
-      "source": "조선일보",
-      "when": "2026-12-25T15:51:03+00:00",
-      "hours_ago": 6.6,
-      "category": "Desescalada / acuerdo",
-      "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.67
-    },
-    {
-      "title": "USA Rare Earth Rose 5% on Christmas Eve Despite a U.S.-China Truce Extension That Sank Rare-Earth Stocks Overnight - 24/7 Wall St.",
-      "source": "24/7 Wall St.",
-      "when": "2026-12-25T15:07:00+00:00",
-      "hours_ago": 7.3,
-      "category": "Desescalada / acuerdo",
-      "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.63
-    },
-    {
-      "title": "Iran hardens stance: Hormuz Strait to reopen only after war ends - Madhyamam",
-      "source": "Madhyamam",
-      "when": "2026-12-25T12:31:22+00:00",
-      "hours_ago": 9.9,
-      "category": "Desescalada / acuerdo",
-      "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.5
-    },
-    {
-      "title": "Thin Year-End Trading in Focus as Fed FOMC Minutes and BOJ Opinions to Shape Next Year's Rate Hike Timing - BigGo Finance",
-      "source": "BigGo Finance",
-      "when": "2026-12-25T21:25:00+00:00",
-      "hours_ago": 1.0,
-      "category": "Fed hawkish",
+      "title": "How U.S.-Cuba Relations Reached a Missile Strike, From Castro to Trump - Around Prague",
+      "source": "Around Prague",
+      "when": "2026-12-28T16:57:14+00:00",
+      "hours_ago": 4.8,
+      "category": "Geopolitica/escalada",
       "direction": "bajista",
-      "why": "Sesgo hawkish presiona valoraciones tech del US100",
-      "score": -2.46
+      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "score": -2.76
     },
     {
-      "title": "Egypt welcomes Trump-announced temporary truce between Russia and Ukraine - Foreign Affairs - Egypt - Ahram Online",
-      "source": "Ahram Online",
-      "when": "2026-12-25T11:04:41+00:00",
-      "hours_ago": 11.4,
+      "title": "Trump to Let China Chip Curbs Become Law, Testing Trade Truce - Bloomberg.com",
+      "source": "Bloomberg.com",
+      "when": "2026-12-28T16:28:17+00:00",
+      "hours_ago": 5.3,
       "category": "Desescalada / acuerdo",
       "direction": "alcista",
       "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.43
+      "score": 2.74
     },
     {
-      "title": "China weighs rare-earth export ban as Trump prepares to sign AI chip-export law - CEO Economy",
-      "source": "CEO Economy",
-      "when": "2026-12-25T20:36:27+00:00",
-      "hours_ago": 1.8,
-      "category": "Aranceles / guerra comercial",
+      "title": "Trump calls Fed Reserve ‘most dangerous enemy’ of US in fresh attack over interest rates - The Financial Express",
+      "source": "The Financial Express",
+      "when": "2026-12-28T16:23:03+00:00",
+      "hours_ago": 5.4,
+      "category": "Geopolitica/escalada",
       "direction": "bajista",
-      "why": "Aranceles/limites a chips danan a las tecnologicas del US100",
-      "score": -2.42
-    },
-    {
-      "title": "PayPal Stock at 11 Times Earnings, Below a Rejected Buyout Price: Is It a Bargain? - 24/7 Wall St.",
-      "source": "24/7 Wall St.",
-      "when": "2026-12-25T19:02:00+00:00",
-      "hours_ago": 3.4,
-      "category": "Diplomacia rota",
-      "direction": "bajista",
-      "why": "Ruptura de negociaciones aumenta la incertidumbre",
-      "score": -2.36
+      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "score": -2.73
     }
   ],
-  "conclusion": "El contexto de noticias inclina al US100 en sentido alcista (pulso +9/100). Presion bajista por: Aranceles / guerra comercial (Aranceles/limites a chips danan a las tecnologicas del US100); Geopolitica/escalada (Escalada geopolitica = risk-off, salida de activos de riesgo); Fed hawkish (Sesgo hawkish presiona valoraciones tech del US100). Apoyo alcista por: Desescalada / acuerdo (Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo); Fed dovish/pausa (Sesgo dovish/pausa de la Fed favorece a las tecnologicas/US100); Petroleo a la baja (Petroleo a la baja alivia presion inflacionaria -> apoyo al US100). Recuerda: los titulares geopoliticos pueden revertir el sesgo tecnico en minutos; ajusta riesgo ante eventos vivos.",
-  "raw_count": 510
+  "conclusion": "El contexto de noticias inclina al US100 en sentido bajista (pulso -53/100). Presion bajista por: Geopolitica/escalada (Escalada geopolitica = risk-off, salida de activos de riesgo); Aranceles / guerra comercial (Aranceles/limites a chips danan a las tecnologicas del US100); Mercado risk-off (Tono de mercado negativo (risk-off)). Apoyo alcista por: Petroleo a la baja (Petroleo a la baja alivia presion inflacionaria -> apoyo al US100); Fed dovish/pausa (Sesgo dovish/pausa de la Fed favorece a las tecnologicas/US100); Desescalada / acuerdo (Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo). Recuerda: los titulares geopoliticos pueden revertir el sesgo tecnico en minutos; ajusta riesgo ante eventos vivos.",
+  "raw_count": 595
 }
