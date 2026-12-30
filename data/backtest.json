@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "generated_at": "2026-12-29T04:18:26.807671+00:00",
+  "generated_at": "2026-12-30T02:52:30.891756+00:00",
   "period": {
-    "from": "2017-10-16",
-    "to": "2026-12-28",
+    "from": "2017-10-17",
+    "to": "2026-12-29",
     "trading_days": 2292,
     "years": 9.1
   },
@@ -20,12 +20,12 @@
     },
     {
       "bucket": "Bajista (-55..-22)",
-      "n": 259,
-      "avg_fwd_1d": 0.249,
-      "avg_fwd_5d": 0.298,
-      "avg_fwd_10d": 0.584,
-      "avg_fwd_20d": 1.907,
-      "hit_rate_5d": 45.6
+      "n": 260,
+      "avg_fwd_1d": 0.255,
+      "avg_fwd_5d": 0.288,
+      "avg_fwd_10d": 0.566,
+      "avg_fwd_20d": 1.91,
+      "hit_rate_5d": 45.8
     },
     {
       "bucket": "Neutral (-22..22)",
@@ -47,18 +47,18 @@
     },
     {
       "bucket": "Alcista fuerte (>=55)",
-      "n": 74,
-      "avg_fwd_1d": 0.037,
-      "avg_fwd_5d": 0.121,
-      "avg_fwd_10d": 0.805,
-      "avg_fwd_20d": 1.623,
-      "hit_rate_5d": 54.1
+      "n": 73,
+      "avg_fwd_1d": 0.036,
+      "avg_fwd_5d": 0.133,
+      "avg_fwd_10d": 0.79,
+      "avg_fwd_20d": 1.6,
+      "hit_rate_5d": 54.8
     }
   ],
-  "corr_bias_vs_fwd5d": -0.024,
+  "corr_bias_vs_fwd5d": -0.023,
   "strategy": {
-    "total_return_pct": 11.9,
-    "buyhold_return_pct": 337.1,
+    "total_return_pct": 11.5,
+    "buyhold_return_pct": 342.1,
     "annualized_pct": 1.2,
     "sharpe": 0.18,
     "max_drawdown_pct": -15.2,

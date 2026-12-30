@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "generated_at": "2026-12-29T04:18:27.404775+00:00",
+  "generated_at": "2026-12-30T02:52:31.749803+00:00",
   "period": {
-    "from": "2017-10-16",
-    "to": "2026-12-28",
+    "from": "2017-10-17",
+    "to": "2026-12-29",
     "years": 9.2
   },
   "grid": {
@@ -112,10 +112,10 @@
       {
         "n": 69,
         "win_rate": 34.8,
-        "avg_trade_pct": -0.363,
-        "avg_win_pct": 1.961,
+        "avg_trade_pct": -0.364,
+        "avg_win_pct": 1.958,
         "avg_loss_pct": -1.602,
-        "total_pct": -25.0,
+        "total_pct": -25.1,
         "profit_factor": 0.65,
         "threshold": 50,
         "hold_days": 5
@@ -139,10 +139,10 @@
       {
         "n": 46,
         "win_rate": 32.6,
-        "avg_trade_pct": -0.939,
+        "avg_trade_pct": -0.944,
         "avg_win_pct": 2.375,
-        "avg_loss_pct": -2.543,
-        "total_pct": -43.2,
+        "avg_loss_pct": -2.55,
+        "total_pct": -43.4,
         "profit_factor": 0.45,
         "threshold": 50,
         "hold_days": 10
@@ -166,10 +166,10 @@
       {
         "n": 34,
         "win_rate": 26.5,
-        "avg_trade_pct": -1.521,
+        "avg_trade_pct": -1.506,
         "avg_win_pct": 5.344,
-        "avg_loss_pct": -3.992,
-        "total_pct": -51.7,
+        "avg_loss_pct": -3.972,
+        "total_pct": -51.2,
         "profit_factor": 0.48,
         "threshold": 50,
         "hold_days": 20
