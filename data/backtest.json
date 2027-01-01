@@ -1,10 +1,10 @@
 {
   "ok": true,
-  "generated_at": "2026-12-31T02:53:00.069965+00:00",
+  "generated_at": "2027-01-01T02:59:31.755304+00:00",
   "period": {
     "from": "2017-10-18",
-    "to": "2026-12-30",
-    "trading_days": 2292,
+    "to": "2026-12-31",
+    "trading_days": 2293,
     "years": 9.1
   },
   "note": "Backtest del nucleo tecnico (5 de 7 factores; sin breadth/sectores). Pesos renormalizados.",
@@ -29,11 +29,11 @@
     },
     {
       "bucket": "Neutral (-22..22)",
-      "n": 720,
-      "avg_fwd_1d": 0.056,
-      "avg_fwd_5d": 0.387,
-      "avg_fwd_10d": 0.775,
-      "avg_fwd_20d": 1.738,
+      "n": 721,
+      "avg_fwd_1d": 0.057,
+      "avg_fwd_5d": 0.384,
+      "avg_fwd_10d": 0.768,
+      "avg_fwd_20d": 1.735,
       "hit_rate_5d": null
     },
     {
@@ -55,12 +55,12 @@
       "hit_rate_5d": 55.6
     }
   ],
-  "corr_bias_vs_fwd5d": -0.023,
+  "corr_bias_vs_fwd5d": -0.022,
   "strategy": {
-    "total_return_pct": 11.0,
-    "buyhold_return_pct": 350.2,
+    "total_return_pct": 11.1,
+    "buyhold_return_pct": 347.6,
     "annualized_pct": 1.2,
-    "sharpe": 0.17,
+    "sharpe": 0.18,
     "max_drawdown_pct": -15.2,
     "buyhold_max_drawdown_pct": -35.6,
     "win_rate_pct": 52.9
