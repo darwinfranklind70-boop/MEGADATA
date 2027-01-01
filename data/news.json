@@ -1,175 +1,175 @@
 {
   "ok": true,
-  "generated_at": "2026-12-31T19:08:15.865531+00:00",
+  "generated_at": "2027-01-01T00:23:41.290962+00:00",
   "source": "Google News RSS (gratis)",
-  "news_pulse": -71.9,
+  "news_pulse": -72.4,
   "label": "bajista",
   "drivers": [
     {
       "category": "Aranceles / guerra comercial",
-      "score": -42.91,
+      "score": -41.17,
       "direction": "bajista",
       "why": "Aranceles/limites a chips danan a las tecnologicas del US100",
       "n": 21
     },
     {
       "category": "Petroleo al alza",
-      "score": -38.56,
+      "score": -36.27,
       "direction": "bajista",
       "why": "Petroleo al alza alimenta inflacion y frena al Nasdaq",
       "n": 22
     },
     {
-      "category": "Fed hawkish",
-      "score": -23.17,
-      "direction": "bajista",
-      "why": "Sesgo hawkish presiona valoraciones tech del US100",
-      "n": 14
-    },
-    {
       "category": "Geopolitica/escalada",
-      "score": -18.19,
+      "score": -24.59,
       "direction": "bajista",
       "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "n": 9
+      "n": 10
+    },
+    {
+      "category": "Fed hawkish",
+      "score": -16.05,
+      "direction": "bajista",
+      "why": "Sesgo hawkish presiona valoraciones tech del US100",
+      "n": 10
     },
     {
       "category": "Desescalada / acuerdo",
-      "score": 11.28,
+      "score": 10.36,
       "direction": "alcista",
       "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "n": 6
+      "n": 5
     },
     {
-      "category": "Mercado risk-off",
-      "score": -8.25,
-      "direction": "bajista",
-      "why": "Tono de mercado negativo (risk-off)",
-      "n": 7
+      "category": "Petroleo a la baja",
+      "score": 5.17,
+      "direction": "alcista",
+      "why": "Petroleo a la baja alivia presion inflacionaria -> apoyo al US100",
+      "n": 4
     }
   ],
   "headlines": [
     {
+      "title": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ",
+      "source": "WSJ",
+      "when": "2026-12-31T20:09:00+00:00",
+      "hours_ago": 4.2,
+      "category": "Geopolitica/escalada",
+      "direction": "bajista",
+      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "score": -6.04
+    },
+    {
+      "title": "Explosions reported near Bandar Abbas airport in southern Iran, officials deny attack - report - The Jerusalem Post",
+      "source": "The Jerusalem Post",
+      "when": "2026-12-31T23:36:00+00:00",
+      "hours_ago": 0.8,
+      "category": "Geopolitica/escalada",
+      "direction": "bajista",
+      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "score": -2.96
+    },
+    {
+      "title": "US Semiconductor Restrictions Take Effect on the 1st... Chinese State Media Declares \"The Blockade Line Is the Starting Line\" for Self-Reliance - BigGo Finance",
+      "source": "BigGo Finance",
+      "when": "2026-12-31T22:25:00+00:00",
+      "hours_ago": 2.0,
+      "category": "Geopolitica/escalada",
+      "direction": "bajista",
+      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "score": -2.9
+    },
+    {
+      "title": "Traders Place $430 Million Bet on Lower Oil Price Before Trump Ceasefire Extension - EnergyNow.com",
+      "source": "EnergyNow.com",
+      "when": "2026-12-31T14:56:51+00:00",
+      "hours_ago": 9.4,
+      "category": "Desescalada / acuerdo",
+      "direction": "alcista",
+      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
+      "score": 2.53
+    },
+    {
       "title": "Missile launchers on the shoreline: Trump’s Palm Beach defenses staying longer - Baltimore Sun",
       "source": "Baltimore Sun",
       "when": "2026-12-31T14:48:20+00:00",
-      "hours_ago": 4.3,
+      "hours_ago": 9.6,
       "category": "Geopolitica/escalada",
       "direction": "bajista",
       "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.78
+      "score": -2.52
     },
     {
-      "title": "Israel braces for possible Iranian missile attacks as Donald Trump weighs new strikes - The Jerusalem Post",
-      "source": "The Jerusalem Post",
-      "when": "2026-12-31T11:44:03+00:00",
-      "hours_ago": 7.4,
-      "category": "Geopolitica/escalada",
+      "title": "Trump to slap 35% tariff on Canadian cars and auto parts - NBC News",
+      "source": "NBC News",
+      "when": "2026-12-31T23:07:19+00:00",
+      "hours_ago": 1.3,
+      "category": "Aranceles / guerra comercial",
       "direction": "bajista",
-      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.63
+      "why": "Aranceles/limites a chips danan a las tecnologicas del US100",
+      "score": -2.45
+    },
+    {
+      "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War - The New York Times",
+      "source": "The New York Times",
+      "when": "2026-12-31T21:46:51+00:00",
+      "hours_ago": 2.6,
+      "category": "Aranceles / guerra comercial",
+      "direction": "bajista",
+      "why": "Aranceles/limites a chips danan a las tecnologicas del US100",
+      "score": -2.39
     },
     {
       "title": "Iran says new U.S. attack would threaten the whole region - NBC News",
       "source": "NBC News",
       "when": "2026-12-31T10:49:43+00:00",
-      "hours_ago": 8.3,
+      "hours_ago": 13.6,
       "category": "Geopolitica/escalada",
       "direction": "bajista",
       "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.58
+      "score": -2.32
     },
     {
-      "title": "Could a New US Attack on Iran Push the Entire Middle East Towards Wider War? - Modern Diplomacy",
-      "source": "Modern Diplomacy",
-      "when": "2026-12-31T09:08:29+00:00",
-      "hours_ago": 10.0,
-      "category": "Geopolitica/escalada",
+      "title": "Reuters: China weighs rare earth export ban over US chip legislation - Digg",
+      "source": "Digg",
+      "when": "2026-12-31T19:12:15+00:00",
+      "hours_ago": 5.2,
+      "category": "Aranceles / guerra comercial",
       "direction": "bajista",
-      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.5
-    },
-    {
-      "title": "It’s the inflation fight, not recession, we should fear most - The Australian",
-      "source": "The Australian",
-      "when": "2026-12-31T18:17:51+00:00",
-      "hours_ago": 0.8,
-      "category": "Recesion / debilidad",
-      "direction": "bajista",
-      "why": "Temor de recesion pesa sobre las acciones",
-      "score": -2.46
-    },
-    {
-      "title": "Trump signs Chinese car ban bill in fresh risk to trade ties amid truce extension - ThePrint",
-      "source": "ThePrint",
-      "when": "2026-12-31T08:19:55+00:00",
-      "hours_ago": 10.8,
-      "category": "Desescalada / acuerdo",
-      "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.46
-    },
-    {
-      "title": "Fed rate hike fears drag gold towards worst annual loss since 2013 - The Korea Times",
-      "source": "The Korea Times",
-      "when": "2026-12-31T17:49:00+00:00",
-      "hours_ago": 1.3,
-      "category": "Fed hawkish",
-      "direction": "bajista",
-      "why": "Sesgo hawkish presiona valoraciones tech del US100",
-      "score": -2.44
+      "why": "Aranceles/limites a chips danan a las tecnologicas del US100",
+      "score": -2.28
     },
     {
       "title": "Trump hits refined copper imports with 15% tariff - Reuters",
       "source": "Reuters",
-      "when": "2026-12-31T16:44:05+00:00",
-      "hours_ago": 2.4,
+      "when": "2026-12-31T18:51:58+00:00",
+      "hours_ago": 5.5,
       "category": "Aranceles / guerra comercial",
       "direction": "bajista",
       "why": "Aranceles/limites a chips danan a las tecnologicas del US100",
-      "score": -2.4
+      "score": -2.27
     },
     {
-      "title": "Washington Extends Its China Truce, Then Slams The Door On Chinese Cars - Outlook India",
-      "source": "Outlook India",
-      "when": "2026-12-31T06:59:10+00:00",
-      "hours_ago": 12.2,
-      "category": "Desescalada / acuerdo",
-      "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.39
-    },
-    {
-      "title": "Ero Copper Stock Soars After Trump’s 15% Copper Tariff Announcement - TradingView",
-      "source": "TradingView",
-      "when": "2026-12-31T16:22:14+00:00",
-      "hours_ago": 2.8,
-      "category": "Aranceles / guerra comercial",
+      "title": "S&P 500 posts weakest year since 2022 with just 5.8% gain as Nvidia drops to $3.2 trillion and Fed hikes rates twice - Investor Junkie",
+      "source": "Investor Junkie",
+      "when": "2026-12-31T18:48:54+00:00",
+      "hours_ago": 5.6,
+      "category": "Fed hawkish",
       "direction": "bajista",
-      "why": "Aranceles/limites a chips danan a las tecnologicas del US100",
-      "score": -2.38
+      "why": "Sesgo hawkish presiona valoraciones tech del US100",
+      "score": -2.27
     },
     {
-      "title": "Ero Copper Stock Soars After Trump’s 15% Copper Tariff Announcement - Benzinga",
-      "source": "Benzinga",
-      "when": "2026-12-31T16:22:14+00:00",
-      "hours_ago": 2.8,
-      "category": "Aranceles / guerra comercial",
+      "title": "It’s the inflation fight, not recession, we should fear most - The Australian",
+      "source": "The Australian",
+      "when": "2026-12-31T18:02:49+00:00",
+      "hours_ago": 6.3,
+      "category": "Recesion / debilidad",
       "direction": "bajista",
-      "why": "Aranceles/limites a chips danan a las tecnologicas del US100",
-      "score": -2.38
-    },
-    {
-      "title": "Trump Jolts Metal Markets With 15% Tariff on Refined Copper - Bloomberg.com",
-      "source": "Bloomberg.com",
-      "when": "2026-12-31T15:42:50+00:00",
-      "hours_ago": 3.4,
-      "category": "Aranceles / guerra comercial",
-      "direction": "bajista",
-      "why": "Aranceles/limites a chips danan a las tecnologicas del US100",
-      "score": -2.36
+      "why": "Temor de recesion pesa sobre las acciones",
+      "score": -2.24
     }
   ],
-  "conclusion": "El contexto de noticias inclina al US100 en sentido bajista (pulso -72/100). Presion bajista por: Aranceles / guerra comercial (Aranceles/limites a chips danan a las tecnologicas del US100); Petroleo al alza (Petroleo al alza alimenta inflacion y frena al Nasdaq); Fed hawkish (Sesgo hawkish presiona valoraciones tech del US100). Apoyo alcista por: Desescalada / acuerdo (Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo); Tech/IA fuerte (Demanda de IA/chips impulsa al Nasdaq); Fed dovish/pausa (Sesgo dovish/pausa de la Fed favorece a las tecnologicas/US100). Recuerda: los titulares geopoliticos pueden revertir el sesgo tecnico en minutos; ajusta riesgo ante eventos vivos.",
-  "raw_count": 512
+  "conclusion": "El contexto de noticias inclina al US100 en sentido bajista (pulso -72/100). Presion bajista por: Aranceles / guerra comercial (Aranceles/limites a chips danan a las tecnologicas del US100); Petroleo al alza (Petroleo al alza alimenta inflacion y frena al Nasdaq); Geopolitica/escalada (Escalada geopolitica = risk-off, salida de activos de riesgo). Apoyo alcista por: Desescalada / acuerdo (Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo); Petroleo a la baja (Petroleo a la baja alivia presion inflacionaria -> apoyo al US100); Tech/IA fuerte (Demanda de IA/chips impulsa al Nasdaq). Recuerda: los titulares geopoliticos pueden revertir el sesgo tecnico en minutos; ajusta riesgo ante eventos vivos.",
+  "raw_count": 518
 }
