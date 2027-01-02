@@ -1,51 +1,51 @@
 {
   "ok": true,
-  "generated_at": "2027-01-01T19:08:18.764624+00:00",
+  "generated_at": "2027-01-02T00:38:54.881084+00:00",
   "source": "Google News RSS (gratis)",
-  "news_pulse": -70.9,
+  "news_pulse": -78.2,
   "label": "bajista",
   "drivers": [
     {
-      "category": "Petroleo al alza",
-      "score": -32.22,
+      "category": "Geopolitica/escalada",
+      "score": -37.48,
       "direction": "bajista",
-      "why": "Petroleo al alza alimenta inflacion y frena al Nasdaq",
-      "n": 24
+      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "n": 15
     },
     {
       "category": "Aranceles / guerra comercial",
-      "score": -24.98,
+      "score": -22.97,
       "direction": "bajista",
       "why": "Aranceles/limites a chips danan a las tecnologicas del US100",
       "n": 18
     },
     {
-      "category": "Geopolitica/escalada",
-      "score": -21.69,
+      "category": "Petroleo al alza",
+      "score": -20.07,
       "direction": "bajista",
-      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "n": 10
+      "why": "Petroleo al alza alimenta inflacion y frena al Nasdaq",
+      "n": 19
     },
     {
       "category": "Fed hawkish",
-      "score": -15.27,
+      "score": -11.94,
       "direction": "bajista",
       "why": "Sesgo hawkish presiona valoraciones tech del US100",
-      "n": 15
+      "n": 10
     },
     {
       "category": "Desescalada / acuerdo",
-      "score": 11.19,
+      "score": 7.81,
       "direction": "alcista",
       "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "n": 6
+      "n": 5
     },
     {
       "category": "Recesion / debilidad",
-      "score": -3.66,
+      "score": -5.52,
       "direction": "bajista",
       "why": "Temor de recesion pesa sobre las acciones",
-      "n": 3
+      "n": 4
     }
   ],
   "headlines": [
@@ -53,123 +53,123 @@
       "title": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ",
       "source": "WSJ",
       "when": "2026-12-31T20:09:00+00:00",
-      "hours_ago": 23.0,
+      "hours_ago": 28.5,
       "category": "Geopolitica/escalada",
       "direction": "bajista",
       "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -4.01
+      "score": -3.41
+    },
+    {
+      "title": "Here's where things stand as US and Israel attack Iran again and Tehran responds - Oregon Public Broadcasting - OPB",
+      "source": "Oregon Public Broadcasting - OPB",
+      "when": "2027-01-02T00:18:46+00:00",
+      "hours_ago": 0.3,
+      "category": "Geopolitica/escalada",
+      "direction": "bajista",
+      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "score": -2.98
+    },
+    {
+      "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’ - The Guardian",
+      "source": "The Guardian",
+      "when": "2027-01-02T00:20:00+00:00",
+      "hours_ago": 0.3,
+      "category": "Geopolitica/escalada",
+      "direction": "bajista",
+      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "score": -2.98
+    },
+    {
+      "title": "NBC 6. . Reports of widespread U.S.-Israeli airstrikes across Iran.\n\nIranian media report widespread air and missile strikes targeting several cities, including Tehran and Mashhad. Air defense systems have reportedly been activated, while unconfirmed reports suggest targeted killings. Iranian retaliation is anticipated.\n\n#Iran #EEUU #Israel - Facebook",
+      "source": "Facebook",
+      "when": "2027-01-02T00:10:25+00:00",
+      "hours_ago": 0.5,
+      "category": "Geopolitica/escalada",
+      "direction": "bajista",
+      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "score": -2.98
+    },
+    {
+      "title": "Trump announces new missile, drone strikes against Iran - The New Region",
+      "source": "The New Region",
+      "when": "2027-01-01T23:59:45+00:00",
+      "hours_ago": 0.7,
+      "category": "Geopolitica/escalada",
+      "direction": "bajista",
+      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "score": -2.97
+    },
+    {
+      "title": "Trump: US striking Iran over nuclear ambitions, assassination plots, 'increasingly brazen conduct' - The Jerusalem Post",
+      "source": "The Jerusalem Post",
+      "when": "2027-01-01T23:52:03+00:00",
+      "hours_ago": 0.8,
+      "category": "Geopolitica/escalada",
+      "direction": "bajista",
+      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "score": -2.96
+    },
+    {
+      "title": "Trump, IDF announce new missile strikes on Iran - ABC17NEWS",
+      "source": "ABC17NEWS",
+      "when": "2027-01-01T23:45:29+00:00",
+      "hours_ago": 0.9,
+      "category": "Geopolitica/escalada",
+      "direction": "bajista",
+      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "score": -2.96
+    },
+    {
+      "title": "IDF confirms joint campaign with US against Iran, says opening strikes targeted military commanders and missile sites - The Times of Israel",
+      "source": "The Times of Israel",
+      "when": "2027-01-01T23:30:22+00:00",
+      "hours_ago": 1.1,
+      "category": "Geopolitica/escalada",
+      "direction": "bajista",
+      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "score": -2.94
+    },
+    {
+      "title": "US and Israel launch joint attack on Iran, Tehran retaliates with missiles - Al Jazeera",
+      "source": "Al Jazeera",
+      "when": "2027-01-01T23:25:14+00:00",
+      "hours_ago": 1.2,
+      "category": "Geopolitica/escalada",
+      "direction": "bajista",
+      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
+      "score": -2.94
     },
     {
       "title": "Is the stock market open today? New Year's Day 2027 trading hours and reopening - AgroLatam",
       "source": "AgroLatam",
       "when": "2027-01-01T16:45:38+00:00",
-      "hours_ago": 2.4,
+      "hours_ago": 7.9,
       "category": "Desescalada / acuerdo",
       "direction": "alcista",
       "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.88
+      "score": 2.61
     },
     {
       "title": "Iran war in 2027: Will the US blockade force a deal or spark new fighting? - Iran International",
       "source": "Iran International",
       "when": "2027-01-01T14:54:22+00:00",
-      "hours_ago": 4.2,
+      "hours_ago": 9.7,
       "category": "Geopolitica/escalada",
       "direction": "bajista",
       "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.79
-    },
-    {
-      "title": "US forces redirected over 300 vessels, disabled 17 during Iran blockade - The New Region",
-      "source": "The New Region",
-      "when": "2027-01-01T14:48:01+00:00",
-      "hours_ago": 4.3,
-      "category": "Geopolitica/escalada",
-      "direction": "bajista",
-      "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.78
+      "score": -2.51
     },
     {
       "title": "U.S. Blockade Chokes Off Cash Flow: Iran's Oil Revenue Estimated to Hit Zero for First Time, 43 Million Barrels Stranded in Persian Gulf - BigGo Finance",
       "source": "BigGo Finance",
       "when": "2027-01-01T14:05:00+00:00",
-      "hours_ago": 5.1,
+      "hours_ago": 10.6,
       "category": "Geopolitica/escalada",
       "direction": "bajista",
       "why": "Escalada geopolitica = risk-off, salida de activos de riesgo",
-      "score": -2.75
-    },
-    {
-      "title": "U.S jobless claims hit 188K — Is crypto facing a longer rate hike cycle? - Cryptonews.net",
-      "source": "Cryptonews.net",
-      "when": "2027-01-01T18:14:14+00:00",
-      "hours_ago": 0.9,
-      "category": "Fed hawkish",
-      "direction": "bajista",
-      "why": "Sesgo hawkish presiona valoraciones tech del US100",
-      "score": -2.46
-    },
-    {
-      "title": "Global markets are closed, set to reopen next week for the new year - Washington Times",
-      "source": "Washington Times",
-      "when": "2027-01-01T08:11:21+00:00",
-      "hours_ago": 10.9,
-      "category": "Desescalada / acuerdo",
-      "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.45
-    },
-    {
-      "title": "LeBlanc calls U.S. tariff hikes 'not helpful,' with talks expected to continue over weekend - CBC",
-      "source": "CBC",
-      "when": "2027-01-01T17:42:55+00:00",
-      "hours_ago": 1.4,
-      "category": "Aranceles / guerra comercial",
-      "direction": "bajista",
-      "why": "Aranceles/limites a chips danan a las tecnologicas del US100",
-      "score": -2.44
-    },
-    {
-      "title": "US Stocks Log Worst Final Trading Day in Over a Decade as $81 Oil and 15% Copper Tariff Hit Wall Street - International Business Times UK",
-      "source": "International Business Times UK",
-      "when": "2027-01-01T17:35:51+00:00",
-      "hours_ago": 1.5,
-      "category": "Aranceles / guerra comercial",
-      "direction": "bajista",
-      "why": "Aranceles/limites a chips danan a las tecnologicas del US100",
-      "score": -2.44
-    },
-    {
-      "title": "No New Year Resolution for the US–Iran Conflict - ORF Middle East",
-      "source": "ORF Middle East",
-      "when": "2027-01-01T02:32:42+00:00",
-      "hours_ago": 16.6,
-      "category": "Desescalada / acuerdo",
-      "direction": "alcista",
-      "why": "Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo",
-      "score": 2.17
-    },
-    {
-      "title": "Stock market today: Dow, S&P 500, Nasdaq fall as oil jumps in 2026’s final trading day - acnoticias.ar",
-      "source": "acnoticias.ar",
-      "when": "2026-12-31T20:07:36+00:00",
-      "hours_ago": 23.0,
-      "category": "Petroleo al alza",
-      "direction": "bajista",
-      "why": "Petroleo al alza alimenta inflacion y frena al Nasdaq",
-      "score": -2.16
-    },
-    {
-      "title": "Australia Faces Recession Risks as Inflation Holds at 4.9 Percent - cwibc.co.id",
-      "source": "cwibc.co.id",
-      "when": "2027-01-01T08:37:36+00:00",
-      "hours_ago": 10.5,
-      "category": "Recesion / debilidad",
-      "direction": "bajista",
-      "why": "Temor de recesion pesa sobre las acciones",
-      "score": -2.06
+      "score": -2.47
     }
   ],
-  "conclusion": "El contexto de noticias inclina al US100 en sentido bajista (pulso -71/100). Presion bajista por: Petroleo al alza (Petroleo al alza alimenta inflacion y frena al Nasdaq); Aranceles / guerra comercial (Aranceles/limites a chips danan a las tecnologicas del US100); Geopolitica/escalada (Escalada geopolitica = risk-off, salida de activos de riesgo). Apoyo alcista por: Desescalada / acuerdo (Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo); Petroleo a la baja (Petroleo a la baja alivia presion inflacionaria -> apoyo al US100); Fed dovish/pausa (Sesgo dovish/pausa de la Fed favorece a las tecnologicas/US100). Recuerda: los titulares geopoliticos pueden revertir el sesgo tecnico en minutos; ajusta riesgo ante eventos vivos.",
+  "conclusion": "El contexto de noticias inclina al US100 en sentido bajista (pulso -78/100). Presion bajista por: Geopolitica/escalada (Escalada geopolitica = risk-off, salida de activos de riesgo); Aranceles / guerra comercial (Aranceles/limites a chips danan a las tecnologicas del US100); Petroleo al alza (Petroleo al alza alimenta inflacion y frena al Nasdaq). Apoyo alcista por: Desescalada / acuerdo (Desescalada reduce la prima de riesgo -> apoyo a activos de riesgo); Petroleo a la baja (Petroleo a la baja alivia presion inflacionaria -> apoyo al US100); Fed dovish/pausa (Sesgo dovish/pausa de la Fed favorece a las tecnologicas/US100). Recuerda: los titulares geopoliticos pueden revertir el sesgo tecnico en minutos; ajusta riesgo ante eventos vivos.",
   "raw_count": 514
 }
